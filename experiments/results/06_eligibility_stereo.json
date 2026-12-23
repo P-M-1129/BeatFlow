@@ -1,0 +1,162 @@
+{
+ "eligibility": {
+  "steady_120": {
+   "kind": "steady (annotated)",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.666160000090315,
+   "stability": 1.2397616275233582e-11,
+   "coverage": 1.0,
+   "bpm": 119.58793989079508
+  },
+  "steady_90": {
+   "kind": "steady (annotated)",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.6671313474544154,
+   "stability": 1.635875274985379e-11,
+   "coverage": 1.0,
+   "bpm": 90.63071082366389
+  },
+  "steady_140": {
+   "kind": "steady (annotated)",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.8536390239526015,
+   "stability": 2.1288329656139782e-11,
+   "coverage": 1.0,
+   "bpm": 69.64404506368993
+  },
+  "slow_70": {
+   "kind": "steady (annotated)",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.789276653415322,
+   "stability": 2.1288329656139782e-11,
+   "coverage": 1.0,
+   "bpm": 69.64404506368993
+  },
+  "intro_100": {
+   "kind": "steady (annotated)",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.7400573593815536,
+   "stability": 1.4845881477604744e-11,
+   "coverage": 1.0,
+   "bpm": 99.86644391212894
+  },
+  "drift_110": {
+   "kind": "steady (annotated)",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.5427918029847516,
+   "stability": 0.02041139233106994,
+   "coverage": 1.0,
+   "bpm": 113.13708498984761
+  },
+  "swing_125": {
+   "kind": "steady (annotated)",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.6911548235077962,
+   "stability": 1.1892588457998559e-11,
+   "coverage": 1.0,
+   "bpm": 124.66633274567998
+  },
+  "rubato": {
+   "kind": "hard case",
+   "status": "conditional",
+   "reasons": [
+    "inconsistent tempo (coverage 0.40)"
+   ],
+   "support": 0.536725756819582,
+   "stability": 0.020696324728403583,
+   "coverage": 0.4,
+   "bpm": 108.52834619581374
+  },
+  "ambient_free": {
+   "kind": "hard case",
+   "status": "excluded",
+   "reasons": [
+    "tempo changes continuously (stability 0.17)"
+   ],
+   "support": 0.3653780814600038,
+   "stability": 0.17388991089202155,
+   "coverage": 0.0,
+   "bpm": 107.03420438288896
+  },
+  "accelerando": {
+   "kind": "hard case",
+   "status": "excluded",
+   "reasons": [
+    "tempo changes continuously (stability 0.31)"
+   ],
+   "support": 0.4022361443963099,
+   "stability": 0.3129329667536023,
+   "coverage": 0.0,
+   "bpm": 105.56063286183155
+  },
+  "silent_gap": {
+   "kind": "hard case",
+   "status": "eligible",
+   "reasons": [
+    "strong, steady pulse"
+   ],
+   "support": 1.5638105134107638,
+   "stability": 1.3472921818507017e-11,
+   "coverage": 0.8,
+   "bpm": 110.04334545117949
+  }
+ },
+ "stereo": {
+  "dual mono": {
+   "mono_peak": 0.899993896484375,
+   "stereo_peak": 0.899993896484375,
+   "bpm": 119.58793989079508,
+   "f_measure": 1.0,
+   "mae": 0.00621521335807059
+  },
+  "anti-phase": {
+   "mono_peak": 0.899993896484375,
+   "stereo_peak": 0.899993896484375,
+   "bpm": 119.58793989079508,
+   "f_measure": 1.0,
+   "mae": 0.00621521335807059
+  },
+  "pad anti-phase (drums in phase)": {
+   "mono_peak": 0.85565185546875,
+   "stereo_peak": 1.0,
+   "bpm": 119.58793989079508,
+   "f_measure": 1.0,
+   "mae": 0.00621521335807059
+  },
+  "drums on left channel only": {
+   "mono_peak": 0.4499969482421875,
+   "stereo_peak": 0.899993896484375,
+   "bpm": 119.58793989079508,
+   "f_measure": 1.0,
+   "mae": 0.00621521335807059
+  },
+  "panned (L/R different content)": {
+   "mono_peak": 0.9080352783203125,
+   "stereo_peak": 0.9241635799407959,
+   "bpm": 119.58793989079508,
+   "f_measure": 0.967032967032967,
+   "mae": 0.00621521335807059
+  }
+ }
+}

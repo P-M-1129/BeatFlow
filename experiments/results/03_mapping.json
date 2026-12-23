@@ -1,0 +1,212 @@
+{
+ "steady_120": {
+  "src_bpm": 119.58793989079508,
+  "n_beats": 44,
+  "targets": {
+   "90.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.6666666666666666,
+    "duration": 28.666666666666664,
+    "factor_min": 1.3050426136363549,
+    "factor_max": 1.3671875000000069
+   },
+   "120.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.5,
+    "duration": 21.5,
+    "factor_min": 0.9787819602272663,
+    "factor_max": 1.025390625000005
+   },
+   "150.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.4,
+    "duration": 17.2,
+    "factor_min": 0.7830255681818131,
+    "factor_max": 0.8203125000000041
+   }
+  }
+ },
+ "steady_90": {
+  "src_bpm": 90.63071082366389,
+  "n_beats": 33,
+  "targets": {
+   "90.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.6666666666666666,
+    "duration": 21.333333333333332,
+    "factor_min": 0.9900323275862049,
+    "factor_max": 1.0253906250000013
+   },
+   "120.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.5,
+    "duration": 16.0,
+    "factor_min": 0.7425242456896537,
+    "factor_max": 0.769042968750001
+   },
+   "150.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.4,
+    "duration": 12.8,
+    "factor_min": 0.594019396551723,
+    "factor_max": 0.6152343750000009
+   }
+  }
+ },
+ "steady_140": {
+  "src_bpm": 69.64404506368993,
+  "n_beats": 27,
+  "targets": {
+   "90.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.6666666666666666,
+    "duration": 17.333333333333332,
+    "factor_min": 0.7759712837837823,
+    "factor_max": 0.7975260416666672
+   },
+   "120.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.5,
+    "duration": 13.0,
+    "factor_min": 0.5819784628378367,
+    "factor_max": 0.5981445312500004
+   },
+   "150.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.4,
+    "duration": 10.399999999999999,
+    "factor_min": 0.4655827702702694,
+    "factor_max": 0.4785156250000004
+   }
+  }
+ },
+ "slow_70": {
+  "src_bpm": 69.64404506368993,
+  "n_beats": 30,
+  "targets": {
+   "90.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.6666666666666666,
+    "duration": 19.333333333333332,
+    "factor_min": 0.7361778846153825,
+    "factor_max": 0.7975260416666672
+   },
+   "120.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.5,
+    "duration": 14.5,
+    "factor_min": 0.5521334134615369,
+    "factor_max": 0.5981445312500004
+   },
+   "150.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.4,
+    "duration": 11.600000000000001,
+    "factor_min": 0.44170673076922956,
+    "factor_max": 0.4785156250000004
+   }
+  }
+ },
+ "intro_100": {
+  "src_bpm": 99.86644391212894,
+  "n_beats": 34,
+  "targets": {
+   "90.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.6666666666666666,
+    "duration": 22.0,
+    "factor_min": 1.1042668269230738,
+    "factor_max": 1.148437500000001
+   },
+   "120.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.5,
+    "duration": 16.5,
+    "factor_min": 0.8282001201923054,
+    "factor_max": 0.8613281250000008
+   },
+   "150.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.4,
+    "duration": 13.200000000000003,
+    "factor_min": 0.6625600961538443,
+    "factor_max": 0.6890625000000007
+   }
+  }
+ },
+ "drift_110": {
+  "src_bpm": 113.13708498984761,
+  "n_beats": 46,
+  "targets": {
+   "90.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.6666666666666666,
+    "duration": 30.0,
+    "factor_min": 1.1962890624999993,
+    "factor_max": 1.305042613636364
+   },
+   "120.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.5,
+    "duration": 22.5,
+    "factor_min": 0.8972167968749994,
+    "factor_max": 0.978781960227273
+   },
+   "150.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.4,
+    "duration": 18.0,
+    "factor_min": 0.7177734374999997,
+    "factor_max": 0.7830255681818186
+   }
+  }
+ },
+ "swing_125": {
+  "src_bpm": 124.66633274567998,
+  "n_beats": 46,
+  "targets": {
+   "90.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.6666666666666666,
+    "duration": 30.0,
+    "factor_min": 1.367187499999997,
+    "factor_max": 1.4355468750000036
+   },
+   "120.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.5,
+    "duration": 22.5,
+    "factor_min": 1.0253906249999976,
+    "factor_max": 1.0766601562500027
+   },
+   "150.0": {
+    "ok": true,
+    "issues": [],
+    "period": 0.4,
+    "duration": 18.0,
+    "factor_min": 0.8203124999999982,
+    "factor_max": 0.8613281250000022
+   }
+  }
+ }
+}

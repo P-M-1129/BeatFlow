@@ -1,0 +1,11 @@
+# virtualenv
+.venv/
+
+# python
+__pycache__/
+*.py[cod]
+
+# rendered audio from experiments/04 (regenerated on every run)
+experiments/output/
+
+.DS_Store

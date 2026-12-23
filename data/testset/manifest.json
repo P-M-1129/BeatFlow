@@ -1,0 +1,77 @@
+{
+ "sample_rate": 22050,
+ "tracks": [
+  {
+   "name": "steady_120",
+   "audio": "steady_120.wav",
+   "annotation": "steady_120.beats.json",
+   "params": {
+    "bpm": 120.0,
+    "duration": 24.0
+   }
+  },
+  {
+   "name": "steady_90",
+   "audio": "steady_90.wav",
+   "annotation": "steady_90.beats.json",
+   "params": {
+    "bpm": 90.0,
+    "duration": 24.0,
+    "seed": 3
+   }
+  },
+  {
+   "name": "steady_140",
+   "audio": "steady_140.wav",
+   "annotation": "steady_140.beats.json",
+   "params": {
+    "bpm": 140.0,
+    "duration": 24.0,
+    "seed": 5
+   }
+  },
+  {
+   "name": "slow_70",
+   "audio": "slow_70.wav",
+   "annotation": "slow_70.beats.json",
+   "params": {
+    "bpm": 70.0,
+    "duration": 26.0,
+    "seed": 7
+   }
+  },
+  {
+   "name": "intro_100",
+   "audio": "intro_100.wav",
+   "annotation": "intro_100.beats.json",
+   "params": {
+    "bpm": 100.0,
+    "duration": 24.0,
+    "intro": 3.0,
+    "seed": 9
+   }
+  },
+  {
+   "name": "drift_110",
+   "audio": "drift_110.wav",
+   "annotation": "drift_110.beats.json",
+   "params": {
+    "bpm": 110.0,
+    "duration": 26.0,
+    "drift": 0.05,
+    "seed": 11
+   }
+  },
+  {
+   "name": "swing_125",
+   "audio": "swing_125.wav",
+   "annotation": "swing_125.beats.json",
+   "params": {
+    "bpm": 125.0,
+    "duration": 24.0,
+    "swing": 0.3,
+    "seed": 13
+   }
+  }
+ ]
+}

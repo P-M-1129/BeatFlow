@@ -1,0 +1,393 @@
+{
+ "steady_120": {
+  "true_bpm": 120.0,
+  "recommended_bpm": 119.58793989079508,
+  "recommend_ok": true,
+  "levels": {
+   "59.79": {
+    "bpm": 59.79396994539754,
+    "score": 2.564271831247751,
+    "evidence": {
+     "n_beats": 24,
+     "salience": 9.430446610912675,
+     "fill": 0.4923293061397694,
+     "alternation": 0.8115162080413377,
+     "dead": 0.08333333333333333,
+     "regularity": 0.9916704936858144
+    },
+    "n_beats": 24,
+    "f_measure": 0.6470588235294118,
+    "mae": 0.006509997938569353,
+    "grid_period": 1.0034456660895839,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   },
+   "119.59": {
+    "bpm": 119.58793989079508,
+    "score": 3.1099700376867045,
+    "evidence": {
+     "n_beats": 44,
+     "salience": 8.260282499888334,
+     "fill": 0.5368088196118065,
+     "alternation": 0.5752727886505419,
+     "dead": 0.0,
+     "regularity": 0.976838433489707
+    },
+    "n_beats": 44,
+    "f_measure": 1.0,
+    "mae": 0.00621521335807059,
+    "grid_period": 0.5017228330447919,
+    "grid_ok": true,
+    "is_recommended": true,
+    "is_annotation": 1.0
+   },
+   "239.18": {
+    "bpm": 239.17587978159017,
+    "score": 1.5870616041025545,
+    "evidence": {
+     "n_beats": 88,
+     "salience": 6.590128541653731,
+     "fill": 0.0,
+     "alternation": 0.5956181985441346,
+     "dead": 0.0,
+     "regularity": 0.9609327530074201
+    },
+    "n_beats": 88,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.00621521335807059,
+    "grid_period": 0.25086141652239596,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   }
+  }
+ },
+ "steady_90": {
+  "true_bpm": 90.0,
+  "recommended_bpm": 90.63071082366389,
+  "recommend_ok": true,
+  "levels": {
+   "45.32": {
+    "bpm": 45.315355411831945,
+    "score": 2.6244783986010223,
+    "evidence": {
+     "n_beats": 18,
+     "salience": 12.23468646571636,
+     "fill": 0.5824385649463192,
+     "alternation": 0.9471968106236108,
+     "dead": 0.05555555555555555,
+     "regularity": 0.9913149627696101
+    },
+    "n_beats": 18,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.006087768440709083,
+    "grid_period": 1.3240544944359822,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   },
+   "90.63": {
+    "bpm": 90.63071082366389,
+    "score": 3.2479942203972407,
+    "evidence": {
+     "n_beats": 33,
+     "salience": 10.710629505675499,
+     "fill": 0.500103318845814,
+     "alternation": 0.6017536894927443,
+     "dead": 0.0,
+     "regularity": 0.9843444019919073
+    },
+    "n_beats": 33,
+    "f_measure": 1.0,
+    "mae": 0.006115577544148753,
+    "grid_period": 0.6620272472179911,
+    "grid_ok": true,
+    "is_recommended": true,
+    "is_annotation": 1.0
+   },
+   "181.26": {
+    "bpm": 181.26142164732778,
+    "score": 1.9546742402813795,
+    "evidence": {
+     "n_beats": 66,
+     "salience": 8.441715025723303,
+     "fill": 0.0,
+     "alternation": 0.5763247193815149,
+     "dead": 0.0,
+     "regularity": 0.9666875235437569
+    },
+    "n_beats": 66,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.006115577544148753,
+    "grid_period": 0.33101362360899556,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   }
+  }
+ },
+ "steady_140": {
+  "true_bpm": 140.0,
+  "recommended_bpm": 139.28809012737986,
+  "recommend_ok": true,
+  "levels": {
+   "69.64": {
+    "bpm": 69.64404506368993,
+    "score": 2.7462619773217893,
+    "evidence": {
+     "n_beats": 27,
+     "salience": 9.32636841137224,
+     "fill": 0.4622788404535004,
+     "alternation": 0.7770208996793044,
+     "dead": 0.037037037037037035,
+     "regularity": 0.9895833333336155
+    },
+    "n_beats": 27,
+    "f_measure": 0.6582278481012659,
+    "mae": 0.006223617652188296,
+    "grid_period": 0.8615237662477763,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   },
+   "139.29": {
+    "bpm": 139.28809012737986,
+    "score": 2.8972912848970815,
+    "evidence": {
+     "n_beats": 53,
+     "salience": 7.385645977613951,
+     "fill": 0.4346012957241579,
+     "alternation": 0.5341721704276633,
+     "dead": 0.018867924528301886,
+     "regularity": 0.9729969137580966
+    },
+    "n_beats": 53,
+    "f_measure": 0.9904761904761905,
+    "mae": 0.006366649223791594,
+    "grid_period": 0.43076188312388813,
+    "grid_ok": true,
+    "is_recommended": true,
+    "is_annotation": 1.0
+   }
+  }
+ },
+ "slow_70": {
+  "true_bpm": 70.0,
+  "recommended_bpm": 69.64404506368993,
+  "recommend_ok": true,
+  "levels": {
+   "69.64": {
+    "bpm": 69.64404506368993,
+    "score": 3.172913232726848,
+    "evidence": {
+     "n_beats": 30,
+     "salience": 12.70169331258827,
+     "fill": 0.500787440573149,
+     "alternation": 0.5989578958776178,
+     "dead": 0.06666666666666667,
+     "regularity": 0.9931386841940705
+    },
+    "n_beats": 30,
+    "f_measure": 0.9655172413793104,
+    "mae": 0.005902170391966459,
+    "grid_period": 0.8615237662477763,
+    "grid_ok": true,
+    "is_recommended": true,
+    "is_annotation": 1.0
+   },
+   "139.29": {
+    "bpm": 139.28809012737986,
+    "score": 2.3054342501272136,
+    "evidence": {
+     "n_beats": 56,
+     "salience": 10.696809291164804,
+     "fill": 0.0,
+     "alternation": 0.5721358863117558,
+     "dead": 0.0,
+     "regularity": 0.9730185932278086
+    },
+    "n_beats": 56,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.005902170391966459,
+    "grid_period": 0.43076188312388813,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   }
+  }
+ },
+ "intro_100": {
+  "true_bpm": 100.0,
+  "recommended_bpm": 99.86644391212894,
+  "recommend_ok": true,
+  "levels": {
+   "49.93": {
+    "bpm": 49.93322195606447,
+    "score": 2.947924344224284,
+    "evidence": {
+     "n_beats": 17,
+     "salience": 12.674101506307856,
+     "fill": 0.5592712542575029,
+     "alternation": 0.8121475654477047,
+     "dead": 0.0,
+     "regularity": 0.9910324081173493
+    },
+    "n_beats": 17,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.007272242230226228,
+    "grid_period": 1.2016048163844333,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   },
+   "99.87": {
+    "bpm": 99.86644391212894,
+    "score": 3.249603109855968,
+    "evidence": {
+     "n_beats": 34,
+     "salience": 10.407469782602485,
+     "fill": 0.5402183984916116,
+     "alternation": 0.6134319365852882,
+     "dead": 0.0,
+     "regularity": 0.9861287695595059
+    },
+    "n_beats": 34,
+    "f_measure": 1.0,
+    "mae": 0.006575963718821056,
+    "grid_period": 0.6008024081922166,
+    "grid_ok": true,
+    "is_recommended": true,
+    "is_annotation": 1.0
+   },
+   "199.73": {
+    "bpm": 199.7328878242579,
+    "score": 1.8762784702800666,
+    "evidence": {
+     "n_beats": 68,
+     "salience": 8.139996256001925,
+     "fill": 0.0,
+     "alternation": 0.5656213297799932,
+     "dead": 0.0,
+     "regularity": 0.9796688027017357
+    },
+    "n_beats": 68,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.006575963718821056,
+    "grid_period": 0.3004012040961083,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   }
+  }
+ },
+ "drift_110": {
+  "true_bpm": 110.0,
+  "recommended_bpm": 113.13708498984761,
+  "recommend_ok": true,
+  "levels": {
+   "56.57": {
+    "bpm": 56.568542494923804,
+    "score": 2.80637971826879,
+    "evidence": {
+     "n_beats": 23,
+     "salience": 10.202372646670849,
+     "fill": 0.5291842292176139,
+     "alternation": 0.7907518371737251,
+     "dead": 0.0,
+     "regularity": 0.9848718161326651
+    },
+    "n_beats": 23,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.007217074253846743,
+    "grid_period": 1.0606601717798212,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   },
+   "113.14": {
+    "bpm": 113.13708498984761,
+    "score": 3.084827649059071,
+    "evidence": {
+     "n_beats": 46,
+     "salience": 8.32299390759858,
+     "fill": 0.5163954482324826,
+     "alternation": 0.6087056354924264,
+     "dead": 0.0,
+     "regularity": 0.9786381708487526
+    },
+    "n_beats": 46,
+    "f_measure": 1.0,
+    "mae": 0.0063575194880810485,
+    "grid_period": 0.5303300858899106,
+    "grid_ok": true,
+    "is_recommended": true,
+    "is_annotation": 1.0
+   },
+   "226.27": {
+    "bpm": 226.27416997969522,
+    "score": 1.6209351558641307,
+    "evidence": {
+     "n_beats": 92,
+     "salience": 6.663187163183501,
+     "fill": 0.0,
+     "alternation": 0.6011515174650864,
+     "dead": 0.0,
+     "regularity": 0.9565050959876347
+    },
+    "n_beats": 92,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.0063575194880810485,
+    "grid_period": 0.2651650429449553,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 0.0
+   }
+  }
+ },
+ "swing_125": {
+  "true_bpm": 125.0,
+  "recommended_bpm": 62.33316637283999,
+  "recommend_ok": false,
+  "levels": {
+   "62.33": {
+    "bpm": 62.33316637283999,
+    "score": 2.8196810321497137,
+    "evidence": {
+     "n_beats": 23,
+     "salience": 10.099417403351833,
+     "fill": 0.498911595299855,
+     "alternation": 0.8093079569809818,
+     "dead": 0.0,
+     "regularity": 0.9887272268804053
+    },
+    "n_beats": 23,
+    "f_measure": 0.6666666666666666,
+    "mae": 0.006692300108451546,
+    "grid_period": 0.9625694231721781,
+    "grid_ok": true,
+    "is_recommended": true,
+    "is_annotation": 0.0
+   },
+   "124.67": {
+    "bpm": 124.66633274567998,
+    "score": 2.063903426692944,
+    "evidence": {
+     "n_beats": 46,
+     "salience": 8.006582366618195,
+     "fill": 2.2601592061819638e-05,
+     "alternation": 0.5511897797142098,
+     "dead": 0.0,
+     "regularity": 0.9771901038337957
+    },
+    "n_beats": 46,
+    "f_measure": 1.0,
+    "mae": 0.006570048309181147,
+    "grid_period": 0.48128471158608904,
+    "grid_ok": true,
+    "is_recommended": false,
+    "is_annotation": 1.0
+   }
+  }
+ }
+}
