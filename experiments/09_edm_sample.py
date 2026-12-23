@@ -21,7 +21,13 @@ import soundfile as sf
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from beatflow import analyze_beats, analyze_two_band, beat_metrics, onset_envelope  # noqa: E402
+from beatflow import (  # noqa: E402
+    analyze_beats,
+    analyze_two_band,
+    beat_metrics,
+    onset_envelope,
+    recommend_level,
+)
 
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 60
 WAV = Path(sys.argv[2]) if len(sys.argv) > 2 else Path.home() / "Downloads/edm_tech_drm_wav.tar"
@@ -65,12 +71,14 @@ def main() -> None:
             env, fps = onset_envelope(y, SR)
             r_full = analyze_beats(env, fps)
             r_two = analyze_two_band(y, SR)
+            r_lvl = recommend_level(env, fps)
             rows.append(
                 {
                     "name": stem,
                     "ref_bpm": ref_bpm,
                     "full_bpm": r_full["bpm"],
                     "two_band_bpm": r_two["bpm"],
+                    "level_bpm": r_lvl["bpm"],
                     "full_f": beat_metrics(r_full["beats"], grid)["f_measure"],
                     "two_band_f": beat_metrics(r_two["beats"], grid)["f_measure"],
                 }
@@ -81,8 +89,9 @@ def main() -> None:
     r = rows
     oct_full = np.mean([abs(np.log2(x["full_bpm"] / x["ref_bpm"])) < 0.05 for x in r])
     oct_two = np.mean([abs(np.log2(x["two_band_bpm"] / x["ref_bpm"])) < 0.05 for x in r])
+    oct_lvl = np.mean([abs(np.log2(x["level_bpm"] / x["ref_bpm"])) < 0.05 for x in r])
     half = np.mean([abs(np.log2(x["full_bpm"] / x["ref_bpm"]) + 1) < 0.05 for x in r])
-    print(f"\nn={len(r)}  octave acc: full={oct_full:.2f} two-band={oct_two:.2f}  (half-tempo errors: {half:.2f})")
+    print(f"\nn={len(r)}  octave acc: full={oct_full:.2f} two-band={oct_two:.2f} level-recommend={oct_lvl:.2f}  (half-tempo errors of full: {half:.2f})")
     print(f"mean F: full={np.mean([x['full_f'] for x in r]):.3f} two-band={np.mean([x['two_band_f'] for x in r]):.3f}")
     out = ROOT / "experiments" / "results" / "09_edm_sample.json"
     out.parent.mkdir(parents=True, exist_ok=True)

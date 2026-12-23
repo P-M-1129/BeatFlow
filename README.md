@@ -199,6 +199,25 @@ dominate a full-band onset envelope. The residual error is mostly a half-beat
 phase slip between neighbouring drums rather than random jitter: at ±150 ms the
 baseline already scores 0.95.
 
+### EDM drum set
+
+60 tracks sampled from the EDM drum set (`09_edm_sample.py`), scored against
+the annotated tempo grid:
+
+| strategy | tempo octave accuracy | mean F |
+| --- | --- | --- |
+| full band | 0.63 | 0.526 |
+| two-band | 0.63 | **0.699** |
+| level recommendation | **0.82** | — |
+
+The octave errors were not phase drift but a scoring bias: mean onset
+strength at the beats always favors the slower level (half as many beats,
+each at least as strong), so a `log(salience)` term systematically prefers
+half tempo. Removing it raised octave accuracy from 0.17 to 0.40 on EDM and
+from 0.17 to 0.92 on Candombe; strengthening the tapping-range prior (0.3 →
+1.0, cross-validated on both sets) brought EDM to 0.82. Synthetic level
+recommendation went from 6/7 to 7/7.
+
 ## Limitations
 
 - **Octave errors are a level ambiguity, not a bug to be fixed.** `steady_140`

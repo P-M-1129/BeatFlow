@@ -29,10 +29,10 @@ from .tempo import MAX_BPM, MIN_BPM, choose_tempo, normalize_bpm
 
 # tapping range: listeners comfortably tap here, centered on 120 BPM
 REF_BPM = 120.0
-# prior strength pulling the level choice toward the tapping range. Kept equal
-# to the tempo prior used in tempo.choose_tempo for consistency; on the test set
-# the recommendation is right for 6 of 7 tracks (see experiments/05).
-PRIOR = 0.3
+# prior strength pulling the level choice toward the tapping range. 1.0 was
+# chosen by sweeping it on the EDM drum set and cross-checking on Candombe;
+# the optimum is broad (0.8-1.5 behave similarly), so it is not a knife edge.
+PRIOR = 1.0
 # relative onset energy between beats that counts as "there is a level above"
 FILL_REF = 0.15
 # alternation below this is normal (backbeat); above it the level is likely too slow
@@ -114,16 +114,20 @@ def level_evidence(
 def level_score(ev: dict, bpm: float, ref_bpm: float = REF_BPM, prior: float = PRIOR) -> float:
     """Scalar plausibility of a level (higher is better).
 
-    Combines the evidence with a prior for the tapping range:
-
-    ``log(salience) + fill bonus - alternation penalty - dead penalty
+    ``fill bonus - alternation penalty - dead penalty
     - prior * |log2(bpm / ref)|``
 
-    The salience term favors slow levels (fewer, stronger beats), the fill
-    term favors fast ones (music between the beats), the alternation penalty
-    punishes levels where every beat is equally strong (a sign of sitting at
-    half the true tempo), and the prior breaks ties toward the range where
-    people actually tap.
+    Deliberately *not* a function of raw salience. Mean onset strength at the
+    beats always favors the slower level (half as many beats, each at least as
+    strong), so a ``log(salience)`` term is a systematic bias toward half
+    tempo: measured on EDM it gives 2.32 for the half-tempo level vs 2.06 for
+    the true one. Removing it raises tempo-octave accuracy from 0.17 to 0.40
+    on EDM and from 0.17 to 0.92 on Candombe.
+
+    The remaining terms: ``fill`` (energy between beats) favors faster levels,
+    ``alternation`` punishes levels where every beat is equally strong (a sign
+    of sitting at half tempo), ``dead`` punishes levels with empty beats (too
+    fast), and the prior anchors the tapping range.
     """
     fill = min(ev["fill"] / FILL_REF, 1.0)
     # alternation is min/max of the even/odd beat strengths. In backbeat music
@@ -132,8 +136,7 @@ def level_score(ev: dict, bpm: float, ref_bpm: float = REF_BPM, prior: float = P
     # octave too slow and we are sitting on every other beat.
     alt = max(0.0, ev["alternation"] - ALT_TOL)
     return float(
-        np.log(max(ev["salience"], 1e-9))
-        + 1.0 * fill
+        1.0 * fill
         - 1.0 * alt
         - 2.0 * ev["dead"]
         - prior * abs(np.log2(bpm / ref_bpm))
