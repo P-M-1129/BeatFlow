@@ -25,7 +25,7 @@ audio ──► onset envelope ──► tempo choice ──► DP beat tracking
 
 | Stage | Module | Method |
 | --- | --- | --- |
-| Onset strength | `beatflow/onset.py` | log-mel spectral flux, 2-frame lag, local-mean normalization |
+| Onset strength | `beatflow/onset.py` | log-mel spectral flux, 2-frame lag, local-mean normalization, optional band weighting |
 | Tempo | `beatflow/tempo.py` | comb support at 1×–4× the period + log-tempo prior (80–160 BPM tapping range) |
 | Beat tracking | `beatflow/tracker.py` | dynamic programming over the onset envelope (Ellis-style) |
 | Interpretation | `beatflow/interpret.py` | merge doubles, fill gaps, snap to onsets, regularity confidence |
@@ -111,6 +111,7 @@ python experiments/03_mapping.py      # mapping validation at 90/120/150 BPM
 python experiments/04_end_to_end.py    # end-to-end acceptance (writes WAVs)
 python experiments/05_rhythm_levels.py # level enumeration, recommendation, override
 python experiments/06_eligibility_stereo.py  # eligibility classification + stereo
+python experiments/07_candombe.py [audio_dir] [ann_dir]  # real music (Candombe)
 ```
 
 Results land in `experiments/results/*.json`, rendered audio in
@@ -163,6 +164,23 @@ signal is downmixed (see `to_mono`); rendering stays at the file's native
 sample rate. Channels are summed with per-channel polarity only when a channel
 is strongly anti-correlated (< -0.7) with the first, so a stereo mix is never
 flipped as a whole.
+
+### Real music: Candombe drumming
+
+35 performances with expert annotations (`07_candombe.py`), ±70 ms window:
+
+| onset envelope | F | median F | F @150 ms | Cemgil | tempo octave | tracks F>0.8 |
+| --- | --- | --- | --- | --- | --- | --- |
+| full band (baseline) | 0.571 | 0.631 | 0.952 | 0.456 | 0.97 | 8/35 |
+| low band (60 Hz, 2 oct) | **0.781** | **0.852** | 0.915 | 0.520 | 0.83 | **23/35** |
+
+Real music is much harder than the synthetic set (0.57 vs 0.95). The main cause
+is *which instrument carries the pulse*: in Candombe the tactus is marked by
+the big piano drum, while chico/repique play denser, brighter patterns that
+dominate a full-band onset envelope. Emphasizing the low register recovers
++0.21 F. The residual error is mostly a half-beat phase slip between
+neighbouring drums rather than random jitter: at ±150 ms the baseline already
+scores 0.95.
 
 ## Limitations
 
