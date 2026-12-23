@@ -184,7 +184,8 @@ def stretch_to_fixed_bpm(
     audio = wsola_warp(
         y, src_t * sr, dst_t * sr, frame_len=frame_len, search=search
     )
-    tgt = dst_t[: len(beats)]
+    # dst_t[0] is the origin (t=0), not a beat: beat k is at dst_t[k + 1]
+    tgt = dst_t[1 : len(beats) + 1]
     return audio, tgt
 
 

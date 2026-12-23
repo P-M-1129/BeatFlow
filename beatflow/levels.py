@@ -183,3 +183,40 @@ def track_at_level(
     from .interpret import analyze_beats
 
     return analyze_beats(env, fps, bpm=bpm, tightness=tightness, do_refine=do_refine)
+
+
+def analyze_two_band(
+    y: np.ndarray,
+    sr: int,
+    band_center_hz: float = 60.0,
+    band_width_oct: float = 2.0,
+    tightness: float = 100.0,
+) -> dict:
+    """Full-band level choice, low-band phase, in one call.
+
+    The two bands see different things, which is why this works better than
+    either alone on real drum recordings (Candombe: F 0.813 vs 0.781 low-only
+    and 0.571 full-only, tempo-octave accuracy 0.97):
+
+    - the full band hears every drum, so it judges *which level* the pattern
+      is at,
+    - the low band is dominated by the bass drum that marks the tactus, so it
+      places beats on the pulse rather than on the brighter figures.
+
+    Returns the interpreted beats plus both tempo estimates.
+    """
+    from .interpret import analyze_beats
+    from .onset import onset_envelope
+
+    full, ff = onset_envelope(y, sr)
+    low, fl = onset_envelope(y, sr, band_center_hz=band_center_hz, band_width_oct=band_width_oct)
+
+    full_res = analyze_beats(full, ff, tightness=tightness)
+    low_res = analyze_beats(low, fl, tightness=tightness)
+    res = track_at_level(low, fl, full_res["bpm"], tightness=tightness)
+    return {
+        **res,
+        "level_bpm": float(full_res["bpm"]),
+        "low_band_bpm": float(low_res["bpm"]),
+        "band_center_hz": band_center_hz,
+    }

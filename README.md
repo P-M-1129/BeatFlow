@@ -148,6 +148,16 @@ End-to-end acceptance at 100 and 150 BPM (`04_end_to_end.py`):
 | Re-tracked grid F | — | 0.994–0.996 |
 | Pitch drift | ≤ 1 % | 0.23 % |
 
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+24 tests covering stereo downmix (including anti-phase preservation), tempo
+normalization, mapping invariants, beat matching, WSOLA length/pitch/amplitude,
+onset envelope shape, band weighting, and the full interpretation pipeline.
+
 ## Scope: which music is eligible
 
 The pipeline assumes a **trackable pulse**. `beatflow.eligibility.assess(env, fps)`
