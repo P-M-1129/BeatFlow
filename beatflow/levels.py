@@ -119,11 +119,17 @@ def level_score(ev: dict, bpm: float, ref_bpm: float = REF_BPM, prior: float = P
     ``log(salience) + fill bonus - alternation penalty - dead penalty
     - prior * |log2(bpm / ref)|``
 
-    The salience term favors slow levels (fewer, stronger beats) and the fill
-    term favors fast ones (music between the beats); the prior breaks ties
-    toward the range where people actually tap.
+    The salience term favors slow levels (fewer, stronger beats), the fill
+    term favors fast ones (music between the beats), the alternation penalty
+    punishes levels where every beat is equally strong (a sign of sitting at
+    half the true tempo), and the prior breaks ties toward the range where
+    people actually tap.
     """
     fill = min(ev["fill"] / FILL_REF, 1.0)
+    # alternation is min/max of the even/odd beat strengths. In backbeat music
+    # the true level alternates (snare on 2 and 4), so low is normal; a HIGH
+    # value means every beat is equally strong, i.e. the level is probably one
+    # octave too slow and we are sitting on every other beat.
     alt = max(0.0, ev["alternation"] - ALT_TOL)
     return float(
         np.log(max(ev["salience"], 1e-9))
