@@ -1,0 +1,6015 @@
+{
+ "RWC-P": {
+  "aggregate": {
+   "n": 100,
+   "f_full": 0.8221328348865677,
+   "f_two": 0.7801532107661293,
+   "f_full_150": 0.8461087662321338,
+   "oct_full": 0.77,
+   "oct_level": 0.77,
+   "status": {
+    "eligible": 86,
+    "conditional": 7,
+    "excluded": 7
+   }
+  },
+  "per_track": {
+   "RWC_P001": {
+    "ref_bpm": 136.36363636363487,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.18)"
+    ],
+    "support": 0.8490523265861777,
+    "stability": 0.17643637677273807,
+    "coverage": 0.5,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.9503239740820734,
+    "f_two": 0.9438444924406048,
+    "f_full_150": 0.9913606911447085,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P002": {
+    "ref_bpm": 100.00000000000095,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.257782193161935,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.9814814814814815,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.9530386740331491,
+    "f_two": 0.9917355371900827,
+    "f_full_150": 0.9972375690607734,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P003": {
+    "ref_bpm": 107.14285714285718,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0338659070467735,
+    "stability": 1.3660996798343377e-11,
+    "coverage": 0.723404255319149,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.8918128654970761,
+    "f_two": 0.9370424597364567,
+    "f_full_150": 0.8918128654970761,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P004": {
+    "ref_bpm": 85.71428571428623,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.475301495597918,
+    "stability": 8.645625525856657e-12,
+    "coverage": 0.7966101694915254,
+    "full_bpm": 171.4837540058069,
+    "two_band_bpm": 171.4837540058069,
+    "level_bpm": 85.74187700290345,
+    "f_full": 0.6673209028459274,
+    "f_two": 0.6608357628765792,
+    "f_full_150": 0.6673209028459274,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P005": {
+    "ref_bpm": 136.36363636363598,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2901594653077162,
+    "stability": 1.0943257518333875e-11,
+    "coverage": 0.9090909090909091,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.9799599198396793,
+    "f_two": 0.9249249249249248,
+    "f_full_150": 0.9939879759519038,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P006": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.186677045707297,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9753086419753086,
+    "f_two": 0.9827160493827161,
+    "f_full_150": 0.9975308641975309,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P007": {
+    "ref_bpm": 122.44897959183446,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2761300194971394,
+    "stability": 1.2226934628395909e-11,
+    "coverage": 0.9577464788732394,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.9848993288590604,
+    "f_two": 0.8383333333333334,
+    "f_full_150": 0.9932885906040269,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P008": {
+    "ref_bpm": 127.65957446808541,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3311639745399875,
+    "stability": 1.172885967835972e-11,
+    "coverage": 1.0,
+    "full_bpm": 126.40660989814036,
+    "two_band_bpm": 126.40660989814036,
+    "level_bpm": 126.40660989814036,
+    "f_full": 0.9962073324905184,
+    "f_two": 0.9899244332493703,
+    "f_full_150": 0.9987357774968395,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P009": {
+    "ref_bpm": 70.0116686114353,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.744946344064721,
+    "stability": 0.020696324725904637,
+    "coverage": 0.746268656716418,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 70.61623970325239,
+    "f_full": 0.5642105263157895,
+    "f_two": 0.44889357218124337,
+    "f_full_150": 0.6063157894736841,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P010": {
+    "ref_bpm": 123.71134020618571,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1433079950785987,
+    "stability": 1.2058602806227773e-11,
+    "coverage": 0.9423076923076923,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.9826989619377163,
+    "f_two": 0.9780853517877739,
+    "f_full_150": 0.9873125720876587,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P011": {
+    "ref_bpm": 89.55223880597087,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.54)"
+    ],
+    "support": 1.3582161123600431,
+    "stability": 1.635875274985379e-11,
+    "coverage": 0.5384615384615384,
+    "full_bpm": 90.63071082366389,
+    "two_band_bpm": 90.63071082366389,
+    "level_bpm": 90.63071082366389,
+    "f_full": 0.9705505761843789,
+    "f_two": 0.9707750952986023,
+    "f_full_150": 0.9961587708066582,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P012": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.051796448922842,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.6326530612244898,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9655172413793104,
+    "f_two": 0.9783989834815756,
+    "f_full_150": 0.9885057471264368,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P013": {
+    "ref_bpm": 103.44827586206864,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3848603894012739,
+    "stability": 1.4439920067892618e-11,
+    "coverage": 0.8490566037735849,
+    "full_bpm": 102.67407180503234,
+    "two_band_bpm": 102.67407180503234,
+    "level_bpm": 102.67407180503234,
+    "f_full": 0.9891304347826086,
+    "f_two": 0.4979702300405954,
+    "f_full_150": 0.9945652173913043,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P014": {
+    "ref_bpm": 88.23529411764618,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3176466200920824,
+    "stability": 1.681865988896741e-11,
+    "coverage": 0.8421052631578947,
+    "full_bpm": 88.15240927012887,
+    "two_band_bpm": 88.15240927012887,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.9470588235294117,
+    "f_two": 0.9691629955947136,
+    "f_full_150": 0.9558823529411765,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P015": {
+    "ref_bpm": 133.3333333333325,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5180940887856258,
+    "stability": 2.2502148499939176e-11,
+    "coverage": 0.6666666666666666,
+    "full_bpm": 65.88728138140584,
+    "two_band_bpm": 65.88728138140584,
+    "level_bpm": 131.77456276281168,
+    "f_full": 0.661567877629063,
+    "f_two": 0.4627151051625239,
+    "f_full_150": 0.6653919694072659,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P016": {
+    "ref_bpm": 122.44897959183801,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4075305902147146,
+    "stability": 1.2058602806227773e-11,
+    "coverage": 0.9375,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.9204864359214219,
+    "f_two": 0.983177570093458,
+    "f_full_150": 0.9354536950420954,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P017": {
+    "ref_bpm": 96.77419354838639,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3588484930893547,
+    "stability": 1.5263256016018333e-11,
+    "coverage": 0.9310344827586207,
+    "full_bpm": 97.13559075160376,
+    "two_band_bpm": 97.13559075160376,
+    "level_bpm": 97.13559075160376,
+    "f_full": 0.9854304635761589,
+    "f_two": 0.14834437086092717,
+    "f_full_150": 0.9854304635761589,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P018": {
+    "ref_bpm": 111.11111111111275,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5862409872153242,
+    "stability": 1.3287436122495426e-11,
+    "coverage": 1.0,
+    "full_bpm": 111.57949330803243,
+    "two_band_bpm": 111.57949330803243,
+    "level_bpm": 111.57949330803243,
+    "f_full": 0.0021436227224008574,
+    "f_two": 0.008602150537634409,
+    "f_full_150": 0.004287245444801715,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P019": {
+    "ref_bpm": 130.43478260869338,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.34)"
+    ],
+    "support": 1.1351225685068136,
+    "stability": 2.281626678715147e-11,
+    "coverage": 0.34285714285714286,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.9789644012944985,
+    "f_two": 0.9943319838056679,
+    "f_full_150": 0.9919093851132685,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P020": {
+    "ref_bpm": 133.33333333332828,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.326212859583338,
+    "stability": 1.1250914363254675e-11,
+    "coverage": 0.6833333333333333,
+    "full_bpm": 131.77456276281168,
+    "two_band_bpm": 131.77456276281168,
+    "level_bpm": 131.77456276281168,
+    "f_full": 0.9770992366412213,
+    "f_two": 0.9818875119161107,
+    "f_full_150": 0.9942748091603053,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P021": {
+    "ref_bpm": 98.36065573770502,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.358550787380673,
+    "stability": 1.505312226005443e-11,
+    "coverage": 1.0,
+    "full_bpm": 98.4915530675933,
+    "two_band_bpm": 98.4915530675933,
+    "level_bpm": 98.4915530675933,
+    "f_full": 0.9930232558139536,
+    "f_two": 0.9639115250291036,
+    "f_full_150": 0.9953488372093023,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P022": {
+    "ref_bpm": 136.36363636363487,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3430542798333847,
+    "stability": 1.0943257518333875e-11,
+    "coverage": 0.82,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.9847494553376905,
+    "f_two": 0.989106753812636,
+    "f_full_150": 0.9956427015250545,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P023": {
+    "ref_bpm": 133.33333333332828,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4229811781133535,
+    "stability": 2.2502148499939176e-11,
+    "coverage": 0.6041666666666666,
+    "full_bpm": 65.88728138140584,
+    "two_band_bpm": 65.88728138140584,
+    "level_bpm": 131.77456276281168,
+    "f_full": 0.6275115919629057,
+    "f_two": 0.6492307692307692,
+    "f_full_150": 0.6553323029366306,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P024": {
+    "ref_bpm": 130.43478260869338,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2825617943357785,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 0.9655172413793104,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.9931840311587147,
+    "f_two": 0.9990243902439024,
+    "f_full_150": 0.9990262901655307,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P025": {
+    "ref_bpm": 103.44827586206864,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4766602829281705,
+    "stability": 1.4439920067892618e-11,
+    "coverage": 1.0,
+    "full_bpm": 102.67407180503234,
+    "two_band_bpm": 102.67407180503234,
+    "level_bpm": 102.67407180503234,
+    "f_full": 0.8726851851851852,
+    "f_two": 0.9930555555555556,
+    "f_full_150": 0.8773148148148148,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P026": {
+    "ref_bpm": 157.89473684210716,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5608456529449817,
+    "stability": 1.879127237352944e-11,
+    "coverage": 0.92,
+    "full_bpm": 78.89861635946873,
+    "two_band_bpm": 78.89861635946873,
+    "level_bpm": 157.79723271893747,
+    "f_full": 0.6564885496183206,
+    "f_two": 0.6582278481012659,
+    "f_full_150": 0.6590330788804071,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P027": {
+    "ref_bpm": 124.99999999999527,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0096570042626771,
+    "stability": 1.2058602806227773e-11,
+    "coverage": 1.0,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.9876160990712075,
+    "f_two": 0.9736842105263157,
+    "f_full_150": 0.9922600619195046,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P028": {
+    "ref_bpm": 109.09090909090895,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3157983511913467,
+    "stability": 1.3660996798343377e-11,
+    "coverage": 1.0,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.9407821229050278,
+    "f_two": 0.46428571428571425,
+    "f_full_150": 0.9474860335195532,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P029": {
+    "ref_bpm": 103.44827586206927,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4608935004087713,
+    "stability": 1.4241121421227578e-11,
+    "coverage": 1.0,
+    "full_bpm": 104.10734843535468,
+    "two_band_bpm": 104.10734843535468,
+    "level_bpm": 104.10734843535468,
+    "f_full": 0.8259668508287293,
+    "f_two": 0.8277777777777777,
+    "f_full_150": 0.8314917127071824,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P030": {
+    "ref_bpm": 107.14285714285671,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3328148775889093,
+    "stability": 1.385169720705972e-11,
+    "coverage": 0.9787234042553191,
+    "full_bpm": 107.03420438288896,
+    "two_band_bpm": 107.03420438288896,
+    "level_bpm": 107.03420438288896,
+    "f_full": 0.9867060561299852,
+    "f_two": 0.9867452135493372,
+    "f_full_150": 0.9867060561299852,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P031": {
+    "ref_bpm": 128.7553648068686,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0675666196571452,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 0.7540983606557377,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.8823529411764707,
+    "f_two": 0.8409090909090909,
+    "f_full_150": 0.9563567362428842,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P032": {
+    "ref_bpm": 124.99999999999989,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3239747498847856,
+    "stability": 1.1892588457998559e-11,
+    "coverage": 0.7741935483870968,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.9164265129682997,
+    "f_two": 0.9961612284069097,
+    "f_full_150": 0.9241114313160423,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P033": {
+    "ref_bpm": 107.14285714286214,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8669447432775066,
+    "stability": 1.3660996798343377e-11,
+    "coverage": 0.8285714285714286,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.9174129353233831,
+    "f_two": 0.9472636815920399,
+    "f_full_150": 0.9870646766169153,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P034": {
+    "ref_bpm": 182.92682926829104,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7311420851620076,
+    "stability": 0.020411392333838256,
+    "coverage": 0.64,
+    "full_bpm": 93.17868691747647,
+    "two_band_bpm": 93.17868691747647,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.5860805860805861,
+    "f_two": 0.6390243902439025,
+    "f_full_150": 0.6202686202686203,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P035": {
+    "ref_bpm": 171.42857142857073,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9619894020446371,
+    "stability": 0.020411392335198984,
+    "coverage": 0.6086956521739131,
+    "full_bpm": 84.56144324491044,
+    "two_band_bpm": 84.56144324491044,
+    "level_bpm": 56.568542494923804,
+    "f_full": 0.614609571788413,
+    "f_two": 0.6138364779874214,
+    "f_full_150": 0.6448362720403022,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P036": {
+    "ref_bpm": 136.36363636363598,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9233212593255254,
+    "stability": 1.0943257518333875e-11,
+    "coverage": 0.7792207792207793,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.8756290438533428,
+    "f_two": 0.8626887131560028,
+    "f_full_150": 0.9000718907260963,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P037": {
+    "ref_bpm": 181.8181818181906,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1294033415588836,
+    "stability": 1.6133536966628933e-11,
+    "coverage": 0.8448275862068966,
+    "full_bpm": 91.89586839976279,
+    "two_band_bpm": 91.89586839976279,
+    "level_bpm": 91.89586839976279,
+    "f_full": 0.6143911439114391,
+    "f_two": 0.5756457564575647,
+    "f_full_150": 0.6531365313653136,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P038": {
+    "ref_bpm": 124.99999999999896,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8670007184700868,
+    "stability": 1.1892588457998559e-11,
+    "coverage": 0.8484848484848485,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.1843065693430657,
+    "f_two": 0.14558689717925385,
+    "f_full_150": 0.25364963503649635,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P039": {
+    "ref_bpm": 73.17073170731705,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.51)"
+    ],
+    "support": 1.1544259214207508,
+    "stability": 0.0205538585271382,
+    "coverage": 0.5142857142857142,
+    "full_bpm": 72.60153242537287,
+    "two_band_bpm": 72.60153242537287,
+    "level_bpm": 72.60153242537287,
+    "f_full": 0.9132947976878613,
+    "f_two": 0.9450867052023122,
+    "f_full_150": 0.9653179190751445,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P040": {
+    "ref_bpm": 122.44897959183446,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5791089762593398,
+    "stability": 1.2226934628395909e-11,
+    "coverage": 1.0,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.9966405375139977,
+    "f_two": 0.9955456570155902,
+    "f_full_150": 0.9966405375139977,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P041": {
+    "ref_bpm": 200.0000000000019,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3295953984163067,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.9,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.6425,
+    "f_two": 0.6375,
+    "f_full_150": 0.6575,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P042": {
+    "ref_bpm": 124.99999999999989,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3482902215836592,
+    "stability": 1.1892588457998559e-11,
+    "coverage": 0.9166666666666666,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.9980237154150198,
+    "f_two": 0.9960552268244576,
+    "f_full_150": 0.9980237154150198,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P043": {
+    "ref_bpm": 162.16216216216174,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3507474703051816,
+    "stability": 9.138582152765419e-12,
+    "coverage": 0.7142857142857143,
+    "full_bpm": 162.23351676640465,
+    "two_band_bpm": 162.23351676640465,
+    "level_bpm": 162.23351676640465,
+    "f_full": 0.8177613320999074,
+    "f_two": 0.7715078630897317,
+    "f_full_150": 0.8344125809435708,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P044": {
+    "ref_bpm": 124.99999999999896,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.290287346460325,
+    "stability": 1.2058602806227773e-11,
+    "coverage": 0.9666666666666667,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.9899799599198397,
+    "f_two": 0.7389558232931727,
+    "f_full_150": 0.9939879759519038,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P045": {
+    "ref_bpm": 76.9230769230768,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3002233600181026,
+    "stability": 1.9319566947678894e-11,
+    "coverage": 0.6415094339622641,
+    "full_bpm": 76.74112954602116,
+    "two_band_bpm": 76.74112954602116,
+    "level_bpm": 76.74112954602114,
+    "f_full": 0.983666061705989,
+    "f_two": 0.974820143884892,
+    "f_full_150": 0.9872958257713248,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P046": {
+    "ref_bpm": 166.66666666666694,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.194075562461495,
+    "stability": 1.7532877077472017e-11,
+    "coverage": 0.6666666666666666,
+    "full_bpm": 84.56144324491044,
+    "two_band_bpm": 84.56144324491044,
+    "level_bpm": 84.56144324491044,
+    "f_full": 0.5714285714285715,
+    "f_two": 0.5732009925558312,
+    "f_full_150": 0.6509316770186335,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P047": {
+    "ref_bpm": 93.74999999999991,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3637980965553909,
+    "stability": 1.5692364549855298e-11,
+    "coverage": 0.9,
+    "full_bpm": 94.47941291436243,
+    "two_band_bpm": 94.47941291436243,
+    "level_bpm": 94.47941291436243,
+    "f_full": 0.9826224328593998,
+    "f_two": 0.9764521193092621,
+    "f_full_150": 0.985781990521327,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P048": {
+    "ref_bpm": 85.7142857142871,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.480957398191928,
+    "stability": 1.729149677766767e-11,
+    "coverage": 0.7727272727272727,
+    "full_bpm": 85.74187700290345,
+    "two_band_bpm": 85.74187700290345,
+    "level_bpm": 85.74187700290345,
+    "f_full": 0.9947780678851176,
+    "f_two": 0.9817708333333334,
+    "f_full_150": 0.9947780678851176,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P049": {
+    "ref_bpm": 100.00000000000095,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2631638774413927,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.9850746268656716,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.9966703662597114,
+    "f_two": 0.9988876529477196,
+    "f_full_150": 0.9966703662597114,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P050": {
+    "ref_bpm": 227.27272727272478,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4030035490966382,
+    "stability": 1.2924090482973057e-11,
+    "coverage": 1.0,
+    "full_bpm": 114.71641984126619,
+    "two_band_bpm": 114.71641984126619,
+    "level_bpm": 114.71641984126619,
+    "f_full": 0.664199814986124,
+    "f_two": 0.6506024096385542,
+    "f_full_150": 0.667900092506938,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P051": {
+    "ref_bpm": 103.44827586207181,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.422883442292716,
+    "stability": 1.4241121421227578e-11,
+    "coverage": 0.9775280898876404,
+    "full_bpm": 104.10734843535468,
+    "two_band_bpm": 104.10734843535468,
+    "level_bpm": 104.10734843535468,
+    "f_full": 0.982315112540193,
+    "f_two": 0.983132530120482,
+    "f_full_150": 0.9839228295819935,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P052": {
+    "ref_bpm": 139.53488372093034,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5635219988047995,
+    "stability": 2.1288329656139782e-11,
+    "coverage": 0.8333333333333334,
+    "full_bpm": 69.64404506368993,
+    "two_band_bpm": 69.64404506368993,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.6527415143603134,
+    "f_two": 0.005249343832020997,
+    "f_full_150": 0.660574412532637,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P053": {
+    "ref_bpm": 133.33333333332828,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.113189268103193,
+    "stability": 1.1250914363254675e-11,
+    "coverage": 0.9056603773584906,
+    "full_bpm": 131.77456276281168,
+    "two_band_bpm": 131.77456276281168,
+    "level_bpm": 65.88728138140584,
+    "f_full": 0.9967776584317938,
+    "f_two": 0.5714285714285714,
+    "f_full_150": 0.9967776584317938,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P054": {
+    "ref_bpm": 125.52301255229898,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4214048640020067,
+    "stability": 1.1892588457998559e-11,
+    "coverage": 0.8518518518518519,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.9933628318584071,
+    "f_two": 0.9579646017699115,
+    "f_full_150": 1.0,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P055": {
+    "ref_bpm": 74.07407407407386,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.429678203014642,
+    "stability": 2.0139987057221915e-11,
+    "coverage": 0.9333333333333333,
+    "full_bpm": 73.61501204999,
+    "two_band_bpm": 73.61501204999,
+    "level_bpm": 147.23002409998003,
+    "f_full": 0.9648241206030151,
+    "f_two": 0.9716193656093489,
+    "f_full_150": 0.9849246231155779,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P056": {
+    "ref_bpm": 74.07407407407408,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2009719214714099,
+    "stability": 9.931215819463305e-12,
+    "coverage": 0.8589743589743589,
+    "full_bpm": 149.2852786458892,
+    "two_band_bpm": 149.2852786458892,
+    "level_bpm": 149.2852786458892,
+    "f_full": 0.6573913043478261,
+    "f_two": 0.6585998271391529,
+    "f_full_150": 0.6626086956521738,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P057": {
+    "ref_bpm": 69.76744186046517,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.522898158106572,
+    "stability": 2.1288329656139782e-11,
+    "coverage": 0.90625,
+    "full_bpm": 69.64404506368993,
+    "two_band_bpm": 69.64404506368993,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.9108910891089108,
+    "f_two": 0.2644628099173554,
+    "f_full_150": 0.9306930693069306,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P058": {
+    "ref_bpm": 117.64705882352987,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9624542077833591,
+    "stability": 1.2570680549070776e-11,
+    "coverage": 0.8363636363636363,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.986046511627907,
+    "f_two": 0.984936268829664,
+    "f_full_150": 0.9953488372093023,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P059": {
+    "ref_bpm": 98.36065573770502,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1521822161076534,
+    "stability": 1.505312226005443e-11,
+    "coverage": 0.9387755102040817,
+    "full_bpm": 98.4915530675933,
+    "two_band_bpm": 98.4915530675933,
+    "level_bpm": 98.4915530675933,
+    "f_full": 0.9860896445131375,
+    "f_two": 0.9847560975609757,
+    "f_full_150": 0.9953632148377125,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P060": {
+    "ref_bpm": 146.34146341463537,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4442883455152136,
+    "stability": 1.505312226005443e-11,
+    "coverage": 0.9830508474576272,
+    "full_bpm": 98.4915530675933,
+    "two_band_bpm": 98.4915530675933,
+    "level_bpm": 98.4915530675933,
+    "f_full": 0.3934088568486097,
+    "f_two": 0.39506172839506176,
+    "f_full_150": 0.4057672502574665,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P061": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.558096617630496,
+    "stability": 1.2226934628395909e-11,
+    "coverage": 1.0,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.9982014388489209,
+    "f_two": 0.9982014388489209,
+    "f_full_150": 0.9982014388489209,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P062": {
+    "ref_bpm": 81.08108108108087,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.380099142099805,
+    "stability": 9.138582152765419e-12,
+    "coverage": 0.9555555555555556,
+    "full_bpm": 162.23351676640465,
+    "two_band_bpm": 162.23351676640465,
+    "level_bpm": 81.11675838320232,
+    "f_full": 0.6461949265687583,
+    "f_two": 0.6428571428571428,
+    "f_full_150": 0.664886515353805,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P063": {
+    "ref_bpm": 125.00000000000267,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.36)"
+    ],
+    "support": 1.5255230529357897,
+    "stability": 0.3589993092593148,
+    "coverage": 0.4918032786885246,
+    "full_bpm": 63.20330494907018,
+    "two_band_bpm": 63.20330494907018,
+    "level_bpm": 126.40660989814036,
+    "f_full": 0.636245110821382,
+    "f_two": 0.6023468057366363,
+    "f_full_150": 0.6597131681877445,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P064": {
+    "ref_bpm": 100.00000000000095,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2392694181713764,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.9722222222222222,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.9277486910994764,
+    "f_two": 0.2708333333333333,
+    "f_full_150": 0.9486910994764398,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P065": {
+    "ref_bpm": 75.94936708860767,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.252433542446014,
+    "stability": 1.9589258052033572e-11,
+    "coverage": 0.7321428571428571,
+    "full_bpm": 75.68461173804766,
+    "two_band_bpm": 75.68461173804766,
+    "level_bpm": 75.68461173804766,
+    "f_full": 0.9618055555555556,
+    "f_two": 0.9670710571923744,
+    "f_full_150": 0.9930555555555556,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P066": {
+    "ref_bpm": 75.94936708860835,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.54)"
+    ],
+    "support": 1.1401906533522719,
+    "stability": 1.9589258052033572e-11,
+    "coverage": 0.5384615384615384,
+    "full_bpm": 75.68461173804766,
+    "two_band_bpm": 75.68461173804766,
+    "level_bpm": 75.68461173804766,
+    "f_full": 0.785982478097622,
+    "f_two": 0.8886107634543179,
+    "f_full_150": 0.8060075093867335,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P067": {
+    "ref_bpm": 88.23529411764618,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4785524578813332,
+    "stability": 1.681865988896741e-11,
+    "coverage": 0.9508196721311475,
+    "full_bpm": 88.15240927012887,
+    "two_band_bpm": 88.15240927012887,
+    "level_bpm": 88.15240927012887,
+    "f_full": 0.9764216366158113,
+    "f_two": 0.890125173852573,
+    "f_full_150": 0.9958391123439668,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P068": {
+    "ref_bpm": 92.3076923076915,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3084172459301706,
+    "stability": 1.6133536966628933e-11,
+    "coverage": 0.9027777777777778,
+    "full_bpm": 91.89586839976279,
+    "two_band_bpm": 91.89586839976279,
+    "level_bpm": 91.89586839976279,
+    "f_full": 0.9213483146067415,
+    "f_two": 0.9268841394825648,
+    "f_full_150": 0.9280898876404495,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P069": {
+    "ref_bpm": 61.855670103092855,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1202322081661613,
+    "stability": 1.2058602806227773e-11,
+    "coverage": 0.9318181818181818,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.650994575045208,
+    "f_two": 0.6521344232515894,
+    "f_full_150": 0.6582278481012658,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P070": {
+    "ref_bpm": 103.44827586206927,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2939988365157822,
+    "stability": 1.4241121421227578e-11,
+    "coverage": 0.9830508474576272,
+    "full_bpm": 104.10734843535468,
+    "two_band_bpm": 104.10734843535468,
+    "level_bpm": 104.10734843535468,
+    "f_full": 0.9648484848484847,
+    "f_two": 0.9575757575757575,
+    "f_full_150": 0.9696969696969697,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P071": {
+    "ref_bpm": 139.53488372093034,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.872918713541656,
+    "stability": 0.020696324725904637,
+    "coverage": 0.8285714285714286,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.955108359133127,
+    "f_two": 0.9631901840490797,
+    "f_full_150": 0.9938080495356038,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P072": {
+    "ref_bpm": 82.81573498964815,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.22)"
+    ],
+    "support": 0.4702760662309569,
+    "stability": 0.22098999698380917,
+    "coverage": 0.10416666666666667,
+    "full_bpm": 164.49821226497065,
+    "two_band_bpm": 164.49821226497065,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.5913043478260869,
+    "f_two": 0.5960591133004927,
+    "f_full_150": 0.6509316770186335,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_P073": {
+    "ref_bpm": 149.99999999999787,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.32)"
+    ],
+    "support": 0.5208059013829531,
+    "stability": 0.3177260093774825,
+    "coverage": 0.46875,
+    "full_bpm": 149.2852786458892,
+    "two_band_bpm": 149.2852786458892,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.5053598774885146,
+    "f_two": 0.5835866261398177,
+    "f_full_150": 0.6584992343032159,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P074": {
+    "ref_bpm": 93.74999999999991,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7402367630410653,
+    "stability": 0.02041139233362191,
+    "coverage": 0.7021276595744681,
+    "full_bpm": 94.47941291436243,
+    "two_band_bpm": 94.47941291436243,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.23389830508474577,
+    "f_two": 0.34295415959252973,
+    "f_full_150": 0.35254237288135587,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P075": {
+    "ref_bpm": 107.1428571428574,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5320282232205548,
+    "stability": 0.02041139233161853,
+    "coverage": 0.7959183673469388,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.7604017216642757,
+    "f_two": 0.9470672389127325,
+    "f_full_150": 0.8034433285509325,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P076": {
+    "ref_bpm": 69.76744186046517,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6937823228317841,
+    "stability": 0.020696324725904637,
+    "coverage": 0.6607142857142857,
+    "full_bpm": 139.28809012737986,
+    "two_band_bpm": 139.28809012737986,
+    "level_bpm": 69.64404506368993,
+    "f_full": 0.5981794538361509,
+    "f_two": 0.6069142125480153,
+    "f_full_150": 0.6553966189856958,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P077": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.44153930181202516,
+    "stability": 0.020411392330372806,
+    "coverage": 0.7678571428571429,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.8740416210295728,
+    "f_two": 0.8183807439824946,
+    "f_full_150": 0.9222343921139102,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P078": {
+    "ref_bpm": 75.00000000000006,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7489529507068811,
+    "stability": 0.020411392327940224,
+    "coverage": 0.7619047619047619,
+    "full_bpm": 149.2852786458892,
+    "two_band_bpm": 149.2852786458892,
+    "level_bpm": 74.6426393229446,
+    "f_full": 0.6463157894736842,
+    "f_two": 0.6480331262939959,
+    "f_full_150": 0.6673684210526316,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P079": {
+    "ref_bpm": 92.3076923076915,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.972196460195877,
+    "stability": 1.6133536966628933e-11,
+    "coverage": 0.8153846153846154,
+    "full_bpm": 91.89586839976279,
+    "two_band_bpm": 91.89586839976279,
+    "level_bpm": 91.89586839976279,
+    "f_full": 0.8229426433915212,
+    "f_two": 0.8866749688667497,
+    "f_full_150": 0.8379052369077306,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P080": {
+    "ref_bpm": 80.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.249570449352197,
+    "stability": 1.8532567373820517e-11,
+    "coverage": 0.9245283018867925,
+    "full_bpm": 80.0,
+    "two_band_bpm": 80.0,
+    "level_bpm": 80.0,
+    "f_full": 0.9704347826086956,
+    "f_two": 0.9930313588850175,
+    "f_full_150": 0.9913043478260869,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P081": {
+    "ref_bpm": 89.55223880597028,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9737894049698769,
+    "stability": 1.635875274985379e-11,
+    "coverage": 0.7321428571428571,
+    "full_bpm": 90.63071082366389,
+    "two_band_bpm": 90.63071082366389,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9911242603550297,
+    "f_two": 0.0,
+    "f_full_150": 0.9970414201183432,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P082": {
+    "ref_bpm": 88.23529411764618,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2174304339285604,
+    "stability": 1.681865988896741e-11,
+    "coverage": 0.6829268292682927,
+    "full_bpm": 88.15240927012887,
+    "two_band_bpm": 88.15240927012887,
+    "level_bpm": 88.15240927012887,
+    "f_full": 0.9732510288065844,
+    "f_two": 0.9609856262833676,
+    "f_full_150": 0.9938271604938271,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P083": {
+    "ref_bpm": 139.53488372093034,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6973835501583094,
+    "stability": 0.020696324725904637,
+    "coverage": 0.75,
+    "full_bpm": 139.28809012737986,
+    "two_band_bpm": 139.28809012737986,
+    "level_bpm": 69.64404506368993,
+    "f_full": 0.6639839034205232,
+    "f_two": 0.8832997987927567,
+    "f_full_150": 0.8672032193158954,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P084": {
+    "ref_bpm": 139.534883720928,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1292344376904475,
+    "stability": 1.0792598458274798e-11,
+    "coverage": 0.7647058823529411,
+    "full_bpm": 137.3704698300406,
+    "two_band_bpm": 137.3704698300406,
+    "level_bpm": 137.3704698300406,
+    "f_full": 0.9881610102604578,
+    "f_two": 0.9889415481832543,
+    "f_full_150": 0.9960536700868193,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P085": {
+    "ref_bpm": 98.36065573770502,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1746475805520447,
+    "stability": 1.505312226005443e-11,
+    "coverage": 0.9607843137254902,
+    "full_bpm": 98.4915530675933,
+    "two_band_bpm": 98.4915530675933,
+    "level_bpm": 98.4915530675933,
+    "f_full": 0.06006006006006006,
+    "f_two": 0.47604790419161674,
+    "f_full_150": 0.06906906906906905,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P086": {
+    "ref_bpm": 80.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2695949003322156,
+    "stability": 1.8532567373820517e-11,
+    "coverage": 0.8095238095238095,
+    "full_bpm": 80.0,
+    "two_band_bpm": 80.0,
+    "level_bpm": 160.0,
+    "f_full": 0.9851632047477745,
+    "f_two": 0.9955555555555555,
+    "f_full_150": 0.9970326409495549,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P087": {
+    "ref_bpm": 89.55223880597183,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.324814129210397,
+    "stability": 1.635875274985379e-11,
+    "coverage": 0.9710144927536232,
+    "full_bpm": 90.63071082366389,
+    "two_band_bpm": 90.63071082366389,
+    "level_bpm": 90.63071082366389,
+    "f_full": 0.9668246445497631,
+    "f_two": 0.9527186761229315,
+    "f_full_150": 0.9786729857819905,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P088": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0729253126945273,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9833333333333333,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9928789420142421,
+    "f_two": 0.9867751780264497,
+    "f_full_150": 0.9969481180061037,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P089": {
+    "ref_bpm": 133.3333333333346,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2244020737612449,
+    "stability": 1.1096019700496995e-11,
+    "coverage": 1.0,
+    "full_bpm": 133.6140671085391,
+    "two_band_bpm": 133.6140671085391,
+    "level_bpm": 66.80703355426955,
+    "f_full": 0.855087358684481,
+    "f_two": 0.9958932238193019,
+    "f_full_150": 0.9270298047276465,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P090": {
+    "ref_bpm": 127.65957446808541,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1302903696411983,
+    "stability": 1.172885967835972e-11,
+    "coverage": 0.9264705882352942,
+    "full_bpm": 126.40660989814036,
+    "two_band_bpm": 126.40660989814036,
+    "level_bpm": 126.40660989814036,
+    "f_full": 0.9644405897658282,
+    "f_two": 0.986990459670425,
+    "f_full_150": 0.9887250650477017,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P091": {
+    "ref_bpm": 124.99999999999896,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5377556314320968,
+    "stability": 1.2058602806227773e-11,
+    "coverage": 1.0,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.2844542447629548,
+    "f_two": 0.9405286343612335,
+    "f_full_150": 0.2910694597574421,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P092": {
+    "ref_bpm": 133.3333333333346,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.37)"
+    ],
+    "support": 1.1498526116812706,
+    "stability": 0.3744682519993175,
+    "coverage": 0.4528301886792453,
+    "full_bpm": 133.6140671085391,
+    "two_band_bpm": 133.6140671085391,
+    "level_bpm": 133.6140671085391,
+    "f_full": 0.9927909371781669,
+    "f_two": 0.9969104016477858,
+    "f_full_150": 0.9989701338825953,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P093": {
+    "ref_bpm": 89.55223880597183,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.57)"
+    ],
+    "support": 1.3044981546584986,
+    "stability": 1.635875274985379e-11,
+    "coverage": 0.5714285714285714,
+    "full_bpm": 90.63071082366389,
+    "two_band_bpm": 90.63071082366389,
+    "level_bpm": 90.63071082366389,
+    "f_full": 0.5962566844919786,
+    "f_two": 0.8703703703703703,
+    "f_full_150": 0.6176470588235294,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P094": {
+    "ref_bpm": 77.92207792207796,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1230075077763877,
+    "stability": 1.9053588760453285e-11,
+    "coverage": 0.8333333333333334,
+    "full_bpm": 77.81239579298284,
+    "two_band_bpm": 77.81239579298284,
+    "level_bpm": 77.81239579298284,
+    "f_full": 0.9787985865724383,
+    "f_two": 0.9876977152899824,
+    "f_full_150": 0.9929328621908127,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P095": {
+    "ref_bpm": 162.1621621621664,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.37)"
+    ],
+    "support": 0.6821565759707799,
+    "stability": 0.3667337806265211,
+    "coverage": 0.35714285714285715,
+    "full_bpm": 164.49821226497065,
+    "two_band_bpm": 164.49821226497065,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.8493150684931506,
+    "f_two": 0.684887459807074,
+    "f_full_150": 0.9863013698630138,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P096": {
+    "ref_bpm": 130.43478260869338,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3826166792367682,
+    "stability": 2.281626678715147e-11,
+    "coverage": 0.6029411764705882,
+    "full_bpm": 64.98019170849885,
+    "two_band_bpm": 64.98019170849885,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.6309921962095875,
+    "f_two": 0.6318131256952169,
+    "f_full_150": 0.6443701226309922,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P097": {
+    "ref_bpm": 93.74999999999991,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.58)"
+    ],
+    "support": 1.2143673106041166,
+    "stability": 3.138450609827637e-11,
+    "coverage": 0.576271186440678,
+    "full_bpm": 47.239706457181214,
+    "two_band_bpm": 47.239706457181214,
+    "level_bpm": 94.47941291436243,
+    "f_full": 0.6631205673758865,
+    "f_two": 0.10283687943262412,
+    "f_full_150": 0.6666666666666666,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_P098": {
+    "ref_bpm": 107.33452593917758,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9847764889019244,
+    "stability": 1.3660996798343377e-11,
+    "coverage": 0.9607843137254902,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.9596774193548387,
+    "f_two": 0.9770580296896086,
+    "f_full_150": 0.9919354838709677,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_P099": {
+    "ref_bpm": 73.17073170731705,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.57)"
+    ],
+    "support": 0.8236504867992327,
+    "stability": 0.020411392338008316,
+    "coverage": 0.5675675675675675,
+    "full_bpm": 72.60153242537287,
+    "two_band_bpm": 72.60153242537287,
+    "level_bpm": 145.20306485074573,
+    "f_full": 0.8678237650200267,
+    "f_two": 0.9241011984021305,
+    "f_full_150": 0.9292389853137517,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_P100": {
+    "ref_bpm": 80.0,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.21)"
+    ],
+    "support": 0.884721736177746,
+    "stability": 0.21004011169795203,
+    "coverage": 0.5,
+    "full_bpm": 160.0,
+    "two_band_bpm": 160.0,
+    "level_bpm": 53.51710219144448,
+    "f_full": 0.6422338568935427,
+    "f_two": 0.6539130434782608,
+    "f_full_150": 0.6631762652705061,
+    "oct_full": false,
+    "oct_level": false
+   }
+  }
+ },
+ "RWC-C": {
+  "aggregate": {
+   "n": 61,
+   "f_full": 0.557227352683601,
+   "f_two": 0.5727740630503149,
+   "f_full_150": 0.640470891085289,
+   "oct_full": 0.22950819672131148,
+   "oct_level": 0.2459016393442623,
+   "status": {
+    "eligible": 14,
+    "conditional": 18,
+    "excluded": 29
+   }
+  },
+  "per_track": {
+   "RWC_C001": {
+    "ref_bpm": 299.9999999999318,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.9395914450262874,
+    "stability": 0.040541774981186995,
+    "coverage": 0.7876106194690266,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.46072931276297335,
+    "f_two": 0.4258155033321641,
+    "f_full_150": 0.48597475455820477,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C002": {
+    "ref_bpm": 214.28571428571342,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0222276297517026,
+    "stability": 0.02069632472265206,
+    "coverage": 0.8230088495575221,
+    "full_bpm": 107.03420438288896,
+    "two_band_bpm": 107.03420438288896,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.5856905158069883,
+    "f_two": 0.5605997501041233,
+    "f_full_150": 0.6672212978369385,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C003": {
+    "ref_bpm": 193.54838709677279,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.51)"
+    ],
+    "support": 0.730572866177455,
+    "stability": 0.06039501670280298,
+    "coverage": 0.514018691588785,
+    "full_bpm": 97.13559075160376,
+    "two_band_bpm": 97.13559075160376,
+    "level_bpm": 97.13559075160376,
+    "f_full": 0.5216049382716049,
+    "f_two": 0.4375963020030816,
+    "f_full_150": 0.6244855967078189,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C004": {
+    "ref_bpm": 50.63291139240375,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.13)"
+    ],
+    "support": 0.2931404524957343,
+    "stability": 0.12778603825481788,
+    "coverage": 0.2876712328767123,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.20971563981042654,
+    "f_two": 0.1864608076009501,
+    "f_full_150": 0.3909952606635071,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C005": {
+    "ref_bpm": 124.99999999999527,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.7522435123543989,
+    "stability": 0.04054177497811283,
+    "coverage": 0.7133333333333334,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.7495361781076068,
+    "f_two": 0.7134231305155596,
+    "f_full_150": 0.8098330241187385,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C006": {
+    "ref_bpm": 55.04587155963286,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.299201414919947,
+    "stability": 0.09928528675893748,
+    "coverage": 0.3716216216216216,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.31268436578171094,
+    "f_two": 0.3443396226415094,
+    "f_full_150": 0.40589970501474926,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C007": {
+    "ref_bpm": 92.30769230769553,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 1.21916102993037,
+    "stability": 0.09928528676196947,
+    "coverage": 0.37583892617449666,
+    "full_bpm": 186.35737383495297,
+    "two_band_bpm": 186.35737383495297,
+    "level_bpm": 93.17868691747647,
+    "f_full": 0.6090116279069767,
+    "f_two": 0.6098003629764065,
+    "f_full_150": 0.6504360465116279,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_C008": {
+    "ref_bpm": 285.71428571428453,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.6926222566436743,
+    "stability": 0.09928528676606184,
+    "coverage": 0.4032258064516129,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 141.23247940650478,
+    "f_full": 0.6229508196721311,
+    "f_two": 0.5948081264108352,
+    "f_full_150": 0.6647823629169022,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C009": {
+    "ref_bpm": 56.603773584905596,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.45865418023093846,
+    "stability": 0.09928528675958796,
+    "coverage": 0.3680297397769517,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.21359846055163567,
+    "f_two": 0.20031897926634767,
+    "f_full_150": 0.3938422065426555,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C010": {
+    "ref_bpm": 193.54838709677279,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.31)"
+    ],
+    "support": 0.5102159114095024,
+    "stability": 0.3144250433146216,
+    "coverage": 0.23636363636363636,
+    "full_bpm": 102.67407180503234,
+    "two_band_bpm": 102.67407180503234,
+    "level_bpm": 102.67407180503234,
+    "f_full": 0.530004800768123,
+    "f_two": 0.5107604017216644,
+    "f_full_150": 0.6375420067210753,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C011": {
+    "ref_bpm": 73.17073170731261,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.22)"
+    ],
+    "support": 0.5830142245809948,
+    "stability": 0.22046018110603371,
+    "coverage": 0.2887700534759358,
+    "full_bpm": 155.62479158596568,
+    "two_band_bpm": 155.62479158596568,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.4592381630473478,
+    "f_two": 0.34961075725406937,
+    "f_full_150": 0.5283018867924528,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C012": {
+    "ref_bpm": 65.2173913043477,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.8221938195706353,
+    "stability": 0.041681559388555715,
+    "coverage": 0.7368421052631579,
+    "full_bpm": 131.77456276281168,
+    "two_band_bpm": 131.77456276281168,
+    "level_bpm": 128.17118041433952,
+    "f_full": 0.6003210272873194,
+    "f_two": 0.551004016064257,
+    "f_full_150": 0.6565008025682183,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C013": {
+    "ref_bpm": 130.43478260869338,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.07)",
+     "inconsistent tempo (coverage 0.56)"
+    ],
+    "support": 0.7587208017840575,
+    "stability": 0.07367256918549969,
+    "coverage": 0.5634920634920635,
+    "full_bpm": 131.77456276281168,
+    "two_band_bpm": 131.77456276281168,
+    "level_bpm": 131.77456276281168,
+    "f_full": 0.7882011605415862,
+    "f_two": 0.7327211213146448,
+    "f_full_150": 0.8500967117988395,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C014": {
+    "ref_bpm": 176.4705882353071,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.08)",
+     "inconsistent tempo (coverage 0.23)"
+    ],
+    "support": 0.9783463008752641,
+    "stability": 0.07997493297989439,
+    "coverage": 0.23469387755102042,
+    "full_bpm": 181.2614216473278,
+    "two_band_bpm": 181.2614216473278,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.852112676056338,
+    "f_two": 0.845206684256816,
+    "f_full_150": 0.914612676056338,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_C015": {
+    "ref_bpm": 70.58823529411694,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.19)"
+    ],
+    "support": 0.9916770425915649,
+    "stability": 0.19439296945994813,
+    "coverage": 0.2807017543859649,
+    "full_bpm": 162.23351676640465,
+    "two_band_bpm": 162.23351676640465,
+    "level_bpm": 160.0,
+    "f_full": 0.37099494097807756,
+    "f_two": 0.409297052154195,
+    "f_full_150": 0.5328836424957841,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C016": {
+    "ref_bpm": 61.855670103092855,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7373494526251132,
+    "stability": 0.020696324724470274,
+    "coverage": 0.8666666666666667,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.35202863961813846,
+    "f_two": 0.5463239689181112,
+    "f_full_150": 0.41885441527446304,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C017": {
+    "ref_bpm": 96.7741935483875,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.05)"
+    ],
+    "support": 0.8101950390578215,
+    "stability": 0.05046839584179458,
+    "coverage": 0.6805555555555556,
+    "full_bpm": 98.4915530675933,
+    "two_band_bpm": 98.4915530675933,
+    "level_bpm": 98.4915530675933,
+    "f_full": 0.556390977443609,
+    "f_two": 0.5686695278969958,
+    "f_full_150": 0.618689581095596,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C018": {
+    "ref_bpm": 299.99999999999574,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.14)"
+    ],
+    "support": 0.5722726395655352,
+    "stability": 0.13711210033883586,
+    "coverage": 0.4298245614035088,
+    "full_bpm": 105.56063286183155,
+    "two_band_bpm": 105.56063286183155,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.4519442406456346,
+    "f_two": 0.4522760646108664,
+    "f_full_150": 0.5436537050623624,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C019": {
+    "ref_bpm": 122.44897959183446,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.47)"
+    ],
+    "support": 0.5905634406429964,
+    "stability": 0.04168155938788674,
+    "coverage": 0.47183098591549294,
+    "full_bpm": 128.17118041433952,
+    "two_band_bpm": 128.17118041433952,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.7595370767252465,
+    "f_two": 0.7832047986289632,
+    "f_full_150": 0.8315473639091299,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_C020": {
+    "ref_bpm": 57.14285714285652,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.07)",
+     "inconsistent tempo (coverage 0.48)"
+    ],
+    "support": 0.4825888765818213,
+    "stability": 0.0714673349932162,
+    "coverage": 0.4807692307692308,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.4800443458980045,
+    "f_two": 0.5307479224376731,
+    "f_full_150": 0.5376940133037694,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C021": {
+    "ref_bpm": 57.692307692307345,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.17)"
+    ],
+    "support": 0.6428910886628937,
+    "stability": 0.1739045377105713,
+    "coverage": 0.2727272727272727,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.3003460207612457,
+    "f_two": 0.39944713199723564,
+    "f_full_150": 0.40968858131487895,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C022": {
+    "ref_bpm": 127.65957446808517,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.20)"
+    ],
+    "support": 0.4271348004685459,
+    "stability": 0.19636827468892068,
+    "coverage": 0.3235294117647059,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 128.17118041433952,
+    "f_full": 0.8041958041958042,
+    "f_two": 0.8327526132404182,
+    "f_full_150": 0.8706293706293707,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C023A": {
+    "ref_bpm": 66.66666666666677,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8865988530853668,
+    "stability": 0.020696324725446073,
+    "coverage": 0.8333333333333334,
+    "full_bpm": 133.6140671085391,
+    "two_band_bpm": 133.6140671085391,
+    "level_bpm": 66.80703355426955,
+    "f_full": 0.6440677966101694,
+    "f_two": 0.610441767068273,
+    "f_full_150": 0.652542372881356,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_C023B": {
+    "ref_bpm": 69.76744186046517,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1016134310338659,
+    "stability": 0.020411392328498677,
+    "coverage": 0.9487179487179487,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 70.61623970325239,
+    "f_full": 0.6446886446886446,
+    "f_two": 0.6378378378378378,
+    "f_full_150": 0.652014652014652,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_C023C": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8412388248450399,
+    "stability": 0.02069632472429953,
+    "coverage": 0.8571428571428571,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.7187894073139974,
+    "f_two": 0.9623115577889447,
+    "f_full_150": 0.7389659520807063,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C023D": {
+    "ref_bpm": 146.3414634146341,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.12)"
+    ],
+    "support": 0.5128381052657003,
+    "stability": 0.11742534642647319,
+    "coverage": 0.5,
+    "full_bpm": 149.2852786458892,
+    "two_band_bpm": 149.2852786458892,
+    "level_bpm": 71.6020056742378,
+    "f_full": 0.7504488330341114,
+    "f_two": 0.7491039426523298,
+    "f_full_150": 0.8294434470377019,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_C023E": {
+    "ref_bpm": 61.855670103092855,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8908643488844176,
+    "stability": 0.020696324712580306,
+    "coverage": 0.775,
+    "full_bpm": 62.33316637283999,
+    "two_band_bpm": 62.33316637283999,
+    "level_bpm": 61.475007251520495,
+    "f_full": 0.9642857142857142,
+    "f_two": 0.943620178041543,
+    "f_full_150": 0.976190476190476,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C024A": {
+    "ref_bpm": 146.3414634146341,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8260227940745352,
+    "stability": 0.020553858527279898,
+    "coverage": 1.0,
+    "full_bpm": 145.20306485074573,
+    "two_band_bpm": 145.20306485074573,
+    "level_bpm": 145.20306485074573,
+    "f_full": 0.9639175257731959,
+    "f_two": 0.9690721649484536,
+    "f_full_150": 0.9793814432989691,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C024B": {
+    "ref_bpm": 142.8571428571429,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.807097173764267,
+    "stability": 0.02069632472634445,
+    "coverage": 0.95,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 143.2040113484756,
+    "f_full": 0.912718204488778,
+    "f_two": 0.9149999999999999,
+    "f_full_150": 0.9326683291770573,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C024C": {
+    "ref_bpm": 193.54838709677722,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.001978892255109,
+    "stability": 0.02069632472164418,
+    "coverage": 1.0,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.6545454545454545,
+    "f_two": 0.64,
+    "f_full_150": 0.6545454545454545,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C025A": {
+    "ref_bpm": 75.94936708860699,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2891873906019544,
+    "stability": 9.794489836537433e-12,
+    "coverage": 0.7586206896551724,
+    "full_bpm": 151.36922347609533,
+    "two_band_bpm": 151.36922347609533,
+    "level_bpm": 151.36922347609533,
+    "f_full": 0.4414414414414414,
+    "f_two": 0.449438202247191,
+    "f_full_150": 0.45495495495495497,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C025B": {
+    "ref_bpm": 53.09734513274358,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8802439448079724,
+    "stability": 0.02069632472265206,
+    "coverage": 0.8064516129032258,
+    "full_bpm": 107.03420438288896,
+    "two_band_bpm": 107.03420438288896,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.6042296072507553,
+    "f_two": 0.5934718100890207,
+    "f_full_150": 0.6163141993957704,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C025C": {
+    "ref_bpm": 122.44897959183713,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6100728997503635,
+    "stability": 0.020696324724470274,
+    "coverage": 0.7142857142857143,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.09638554216867469,
+    "f_two": 0.45645645645645644,
+    "f_full_150": 0.5903614457831324,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C025D": {
+    "ref_bpm": 70.58823529411752,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.76162481485858,
+    "stability": 0.02069632472605333,
+    "coverage": 0.8148148148148148,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.6507936507936508,
+    "f_two": 0.6373056994818653,
+    "f_full_150": 0.6507936507936508,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C026": {
+    "ref_bpm": 105.2631578947381,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.20)"
+    ],
+    "support": 0.39802638902281107,
+    "stability": 0.19701364832698023,
+    "coverage": 0.32432432432432434,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.571546052631579,
+    "f_two": 0.6206896551724139,
+    "f_full_150": 0.6636513157894737,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C027": {
+    "ref_bpm": 127.6595744680777,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.05)",
+     "inconsistent tempo (coverage 0.58)"
+    ],
+    "support": 0.5956588013973861,
+    "stability": 0.05224690483647748,
+    "coverage": 0.5818181818181818,
+    "full_bpm": 126.40660989814036,
+    "two_band_bpm": 126.40660989814036,
+    "level_bpm": 126.40660989814036,
+    "f_full": 0.6802721088435374,
+    "f_two": 0.7134935304990757,
+    "f_full_150": 0.7433518862090291,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C028": {
+    "ref_bpm": 115.3846153846068,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.34661806760161085,
+    "stability": 0.09928528675925823,
+    "coverage": 0.4305555555555556,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.6959304983996342,
+    "f_two": 0.6355394378966456,
+    "f_full_150": 0.7956104252400549,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C029": {
+    "ref_bpm": 63.49206349206419,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.20)"
+    ],
+    "support": 0.3214042921507651,
+    "stability": 0.1970136483270675,
+    "coverage": 0.08823529411764706,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.4506437768240344,
+    "f_two": 0.46252676659528913,
+    "f_full_150": 0.5236051502145923,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C030": {
+    "ref_bpm": 38.4615384615384,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.17)"
+    ],
+    "support": 0.30593704240836783,
+    "stability": 0.17388991089202155,
+    "coverage": 0.15517241379310345,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.36886632825719123,
+    "f_two": 0.3636363636363636,
+    "f_full_150": 0.39593908629441626,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C031": {
+    "ref_bpm": 38.33865814696491,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.3300497856384837,
+    "stability": 0.10284831115103465,
+    "coverage": 0.1935483870967742,
+    "full_bpm": 126.40660989814036,
+    "two_band_bpm": 126.40660989814036,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.2275449101796407,
+    "f_two": 0.2371888726207906,
+    "f_full_150": 0.281437125748503,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C032": {
+    "ref_bpm": 92.30769230769201,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.52)"
+    ],
+    "support": 0.6664645795652341,
+    "stability": 0.06039501669857334,
+    "coverage": 0.52,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.32041343669250644,
+    "f_two": 0.35142118863049093,
+    "f_full_150": 0.38759689922480617,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C033": {
+    "ref_bpm": 85.71428571428537,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.25)"
+    ],
+    "support": 0.2858885121095549,
+    "stability": 0.25308037782467013,
+    "coverage": 0.2,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.34255796559461477,
+    "f_two": 0.3540740740740741,
+    "f_full_150": 0.5071054599850411,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C034": {
+    "ref_bpm": 187.49999999998735,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.24)"
+    ],
+    "support": 0.41471731036210996,
+    "stability": 0.24423401528466032,
+    "coverage": 0.28,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.3814147018030513,
+    "f_two": 0.42896551724137927,
+    "f_full_150": 0.6504854368932038,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C035A": {
+    "ref_bpm": 65.21739130434669,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)"
+    ],
+    "support": 0.5632443327661758,
+    "stability": 0.06295973699991171,
+    "coverage": 0.6181818181818182,
+    "full_bpm": 68.6852349150203,
+    "two_band_bpm": 68.6852349150203,
+    "level_bpm": 131.77456276281168,
+    "f_full": 0.83991683991684,
+    "f_two": 0.8429752066115703,
+    "f_full_150": 0.8773388773388774,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C035B": {
+    "ref_bpm": 68.18181818181853,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.53)"
+    ],
+    "support": 0.5858098975361712,
+    "stability": 0.06039501670850315,
+    "coverage": 0.5348837209302325,
+    "full_bpm": 72.60153242537287,
+    "two_band_bpm": 72.60153242537287,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9017632241813602,
+    "f_two": 0.8989898989898989,
+    "f_full_150": 0.9269521410579344,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C035C": {
+    "ref_bpm": 68.18181818181853,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.716679860008053,
+    "stability": 0.0405417749872518,
+    "coverage": 0.6666666666666666,
+    "full_bpm": 70.61623970325239,
+    "two_band_bpm": 70.61623970325239,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.9120879120879122,
+    "f_two": 0.9046321525885559,
+    "f_full_150": 0.934065934065934,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C036": {
+    "ref_bpm": 66.66666666666677,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.45)"
+    ],
+    "support": 0.4573701076220168,
+    "stability": 0.06295973701064878,
+    "coverage": 0.45098039215686275,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.4116743471582181,
+    "f_two": 0.401840490797546,
+    "f_full_150": 0.4546850998463902,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C037": {
+    "ref_bpm": 250.00000000000023,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.53)"
+    ],
+    "support": 0.6833031311927312,
+    "stability": 0.04168155938736025,
+    "coverage": 0.5294117647058824,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.5890736342042756,
+    "f_two": 0.5761124121779859,
+    "f_full_150": 0.65083135391924,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C038": {
+    "ref_bpm": 89.55223880596802,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.16)"
+    ],
+    "support": 0.49466304255708426,
+    "stability": 0.16248721783831965,
+    "coverage": 0.14102564102564102,
+    "full_bpm": 147.23002409998003,
+    "two_band_bpm": 147.23002409998003,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.33558178752107926,
+    "f_two": 0.3087248322147651,
+    "f_full_150": 0.5328836424957841,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C039": {
+    "ref_bpm": 74.99999999999926,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.11)"
+    ],
+    "support": 0.6432782502554313,
+    "stability": 0.10641133554536501,
+    "coverage": 0.1414141414141414,
+    "full_bpm": 164.49821226497065,
+    "two_band_bpm": 164.49821226497065,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.4733803720333547,
+    "f_two": 0.4731457800511509,
+    "f_full_150": 0.5400898011545863,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C040": {
+    "ref_bpm": 61.224489795918565,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.44575957280798806,
+    "stability": 0.09539732466247743,
+    "coverage": 0.3918918918918919,
+    "full_bpm": 128.17118041433952,
+    "two_band_bpm": 128.17118041433952,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.5005370569280345,
+    "f_two": 0.503225806451613,
+    "f_full_150": 0.560687432867884,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C041": {
+    "ref_bpm": 72.2891566265068,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.49206801735190264,
+    "stability": 0.09928528675975619,
+    "coverage": 0.32432432432432434,
+    "full_bpm": 113.13708498984761,
+    "two_band_bpm": 113.13708498984761,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.20131291028446388,
+    "f_two": 0.2675438596491228,
+    "f_full_150": 0.31947483588621445,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C042": {
+    "ref_bpm": 71.42857142857234,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.03)"
+    ],
+    "support": 0.6782062041695524,
+    "stability": 0.03111621394168063,
+    "coverage": 0.6944444444444444,
+    "full_bpm": 147.23002409998003,
+    "two_band_bpm": 147.23002409998003,
+    "level_bpm": 147.23002409998003,
+    "f_full": 0.45000000000000007,
+    "f_two": 0.45506692160611856,
+    "f_full_150": 0.6,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C043": {
+    "ref_bpm": 130.43478260870145,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.16)"
+    ],
+    "support": 0.3549204940011261,
+    "stability": 0.1556358298542466,
+    "coverage": 0.04918032786885246,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.6317757009345795,
+    "f_two": 0.6896551724137933,
+    "f_full_150": 0.8168224299065421,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C044": {
+    "ref_bpm": 206.89655172413853,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7225126758472724,
+    "stability": 0.020411392331997586,
+    "coverage": 0.8571428571428571,
+    "full_bpm": 105.56063286183155,
+    "two_band_bpm": 105.56063286183155,
+    "level_bpm": 105.56063286183155,
+    "f_full": 0.6343042071197411,
+    "f_two": 0.6343042071197411,
+    "f_full_150": 0.6666666666666666,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C045": {
+    "ref_bpm": 58.82352941176462,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.16)"
+    ],
+    "support": 0.4694651468342189,
+    "stability": 0.16256625401685523,
+    "coverage": 0.425,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.608695652173913,
+    "f_two": 0.6182572614107884,
+    "f_full_150": 0.6335403726708074,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C046": {
+    "ref_bpm": 139.53488372093034,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.08)"
+    ],
+    "support": 0.6640667452109087,
+    "stability": 0.08453494692473562,
+    "coverage": 0.5111111111111111,
+    "full_bpm": 139.28809012737986,
+    "two_band_bpm": 139.28809012737986,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.805896805896806,
+    "f_two": 0.8505467800729041,
+    "f_full_150": 0.8624078624078625,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_C047": {
+    "ref_bpm": 68.96551724137895,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.22)"
+    ],
+    "support": 0.3845179715875426,
+    "stability": 0.22046018110465632,
+    "coverage": 0.2777777777777778,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.494148244473342,
+    "f_two": 0.5868421052631579,
+    "f_full_150": 0.5721716514954486,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C048": {
+    "ref_bpm": 57.692307692308134,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.14)"
+    ],
+    "support": 0.3030100461235686,
+    "stability": 0.13711210033883586,
+    "coverage": 0.27692307692307694,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.35216819973718794,
+    "f_two": 0.38582677165354334,
+    "f_full_150": 0.48883048620236536,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_C049": {
+    "ref_bpm": 144.57831325301234,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.52)"
+    ],
+    "support": 0.6512591756953026,
+    "stability": 0.04168155938993092,
+    "coverage": 0.5161290322580645,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 71.6020056742378,
+    "f_full": 0.7999999999999999,
+    "f_two": 0.8292682926829269,
+    "f_full_150": 0.8807017543859649,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_C050": {
+    "ref_bpm": 162.16216216216017,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.17)"
+    ],
+    "support": 0.2878909144346848,
+    "stability": 0.17388991089143324,
+    "coverage": 0.21333333333333335,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.37216828478964403,
+    "f_two": 0.39548022598870053,
+    "f_full_150": 0.6294498381877022,
+    "oct_full": false,
+    "oct_level": false
+   }
+  }
+ },
+ "RWC-J": {
+  "aggregate": {
+   "n": 50,
+   "f_full": 0.6064158086999873,
+   "f_two": 0.6045548892605563,
+   "f_full_150": 0.7344615203543421,
+   "oct_full": 0.58,
+   "oct_level": 0.4,
+   "status": {
+    "eligible": 21,
+    "conditional": 18,
+    "excluded": 11
+   }
+  },
+  "per_track": {
+   "RWC_J001": {
+    "ref_bpm": 161.07382550335473,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.47)"
+    ],
+    "support": 0.5835351762414718,
+    "stability": 0.47370242849553407,
+    "coverage": 0.4489795918367347,
+    "full_bpm": 162.23351676640465,
+    "two_band_bpm": 162.23351676640465,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.1894736842105263,
+    "f_two": 0.1590038314176245,
+    "f_full_150": 0.6239234449760765,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J002": {
+    "ref_bpm": 53.57142857142937,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.53)"
+    ],
+    "support": 0.3588128219891534,
+    "stability": 0.06295973700900158,
+    "coverage": 0.5333333333333333,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.4822695035460994,
+    "f_two": 0.5589430894308943,
+    "f_full_150": 0.5349544072948328,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J003": {
+    "ref_bpm": 190.47619047619185,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.29)"
+    ],
+    "support": 0.37868557595984753,
+    "stability": 0.29493379949542087,
+    "coverage": 0.4594594594594595,
+    "full_bpm": 97.13559075160376,
+    "two_band_bpm": 97.13559075160376,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.4148351648351648,
+    "f_two": 0.3106267029972752,
+    "f_full_150": 0.6318681318681318,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J004": {
+    "ref_bpm": 148.14814814814807,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.55)"
+    ],
+    "support": 0.49526524407680705,
+    "stability": 0.04168155938949155,
+    "coverage": 0.55,
+    "full_bpm": 145.20306485074573,
+    "two_band_bpm": 145.20306485074573,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.5406091370558376,
+    "f_two": 0.5922208281053953,
+    "f_full_150": 0.7766497461928934,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J005": {
+    "ref_bpm": 120.0,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)"
+    ],
+    "support": 0.39685891832071574,
+    "stability": 0.06295973701012238,
+    "coverage": 0.6,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.44096728307254623,
+    "f_two": 0.4801136363636364,
+    "f_full_150": 0.6628733997155051,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J006": {
+    "ref_bpm": 160.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7241688927471885,
+    "stability": 0.020696324727301568,
+    "coverage": 0.6410256410256411,
+    "full_bpm": 160.0,
+    "two_band_bpm": 160.0,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.841726618705036,
+    "f_two": 0.7883040935672515,
+    "f_full_150": 0.9544364508393285,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J007": {
+    "ref_bpm": 80.0,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.47)"
+    ],
+    "support": 0.5967923081373698,
+    "stability": 0.4737024284953059,
+    "coverage": 0.47058823529411764,
+    "full_bpm": 80.0,
+    "two_band_bpm": 80.0,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.48451730418943534,
+    "f_two": 0.5045045045045046,
+    "f_full_150": 0.6848816029143898,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J008": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5872579366707389,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9622641509433962,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.6517647058823528,
+    "f_two": 0.6150234741784038,
+    "f_full_150": 0.72,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J009": {
+    "ref_bpm": 127.65957446808541,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.4275405026710877,
+    "stability": 0.041681559388225285,
+    "coverage": 0.660377358490566,
+    "full_bpm": 128.17118041433952,
+    "two_band_bpm": 128.17118041433952,
+    "level_bpm": 128.17118041433952,
+    "f_full": 0.2502768549280177,
+    "f_two": 0.25193370165745854,
+    "f_full_150": 0.3898117386489479,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J010": {
+    "ref_bpm": 115.38461538461627,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5617007256792779,
+    "stability": 0.02041139233071645,
+    "coverage": 0.875,
+    "full_bpm": 116.31780138562485,
+    "two_band_bpm": 116.31780138562485,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.7301587301587301,
+    "f_two": 0.8052980132450331,
+    "f_full_150": 0.8306878306878307,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J011": {
+    "ref_bpm": 199.9999999999924,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.5374363630259218,
+    "stability": 0.04111166718300315,
+    "coverage": 0.6666666666666666,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.5322175732217572,
+    "f_two": 0.5222502099076407,
+    "f_full_150": 0.6594142259414226,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J012": {
+    "ref_bpm": 66.66666666666835,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.08)"
+    ],
+    "support": 0.4973618831433788,
+    "stability": 0.08453494692457378,
+    "coverage": 0.5365853658536586,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.44827586206896547,
+    "f_two": 0.5205479452054795,
+    "f_full_150": 0.5644283121597096,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J013": {
+    "ref_bpm": 181.81818181818275,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.24)"
+    ],
+    "support": 0.4856925335872157,
+    "stability": 0.24423401527959981,
+    "coverage": 0.41818181818181815,
+    "full_bpm": 91.89586839976279,
+    "two_band_bpm": 91.89586839976279,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.38850346878097136,
+    "f_two": 0.3537549407114625,
+    "f_full_150": 0.5867195242814668,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J014": {
+    "ref_bpm": 176.47058823529972,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.5260547719934262,
+    "stability": 0.04054177497860418,
+    "coverage": 0.6231884057971014,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.38157894736842113,
+    "f_two": 0.3947368421052631,
+    "f_full_150": 0.6154970760233918,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J015": {
+    "ref_bpm": 127.65957446808349,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)"
+    ],
+    "support": 0.45778013486168556,
+    "stability": 0.06039501669977105,
+    "coverage": 0.6119402985074627,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.5152603231597845,
+    "f_two": 0.6435555555555555,
+    "f_full_150": 0.6337522441651705,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J016": {
+    "ref_bpm": 206.89655172413347,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.03)"
+    ],
+    "support": 0.610869570245733,
+    "stability": 0.030546349128974307,
+    "coverage": 0.8382352941176471,
+    "full_bpm": 102.67407180503234,
+    "two_band_bpm": 102.67407180503234,
+    "level_bpm": 104.10734843535468,
+    "f_full": 0.4262526464361327,
+    "f_two": 0.5148936170212766,
+    "f_full_150": 0.6619618913196894,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J017": {
+    "ref_bpm": 57.692307692308134,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)"
+    ],
+    "support": 0.49725838879508466,
+    "stability": 0.06039501670076069,
+    "coverage": 0.6336633663366337,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.49317406143344716,
+    "f_two": 0.49104859335038364,
+    "f_full_150": 0.5648464163822526,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J018": {
+    "ref_bpm": 148.14814814814773,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.13)"
+    ],
+    "support": 0.49772903445414846,
+    "stability": 0.12859310716972555,
+    "coverage": 0.4936708860759494,
+    "full_bpm": 147.23002409998003,
+    "two_band_bpm": 147.23002409998003,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.4606376057254392,
+    "f_two": 0.43359375,
+    "f_full_150": 0.7664281067013663,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J019": {
+    "ref_bpm": 184.61538461538603,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.34)"
+    ],
+    "support": 0.6647895232236152,
+    "stability": 0.3433144281205921,
+    "coverage": 0.3116883116883117,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.39493670886075954,
+    "f_two": 0.3944374209860935,
+    "f_full_150": 0.660759493670886,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J020": {
+    "ref_bpm": 70.58823529411812,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.49947357135885195,
+    "stability": 0.09928528676632045,
+    "coverage": 0.18072289156626506,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 71.6020056742378,
+    "f_full": 0.5076923076923078,
+    "f_two": 0.5387894288150044,
+    "f_full_150": 0.5846153846153845,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_J021": {
+    "ref_bpm": 210.52631578947094,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7023974830117631,
+    "stability": 0.020696324722257485,
+    "coverage": 0.7794117647058824,
+    "full_bpm": 105.56063286183155,
+    "two_band_bpm": 105.56063286183155,
+    "level_bpm": 105.56063286183155,
+    "f_full": 0.5328571428571429,
+    "f_two": 0.5669515669515669,
+    "f_full_150": 0.6642857142857143,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J022": {
+    "ref_bpm": 58.82352941176534,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.5171823442476735,
+    "stability": 0.04168155938736025,
+    "coverage": 0.6037735849056604,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.42617717478052675,
+    "f_two": 0.5023923444976076,
+    "f_full_150": 0.529928172386273,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J023": {
+    "ref_bpm": 173.91304347826144,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.12)"
+    ],
+    "support": 0.5779340283076778,
+    "stability": 0.11832978919840584,
+    "coverage": 0.13043478260869565,
+    "full_bpm": 176.30481854025774,
+    "two_band_bpm": 176.30481854025774,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.4594084329767149,
+    "f_two": 0.6523929471032746,
+    "f_full_150": 0.8042794210195091,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J024": {
+    "ref_bpm": 144.57831325300492,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.6503183287495318,
+    "stability": 0.04111166718312786,
+    "coverage": 0.6111111111111112,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 143.2040113484756,
+    "f_full": 0.9463902787705505,
+    "f_two": 0.9456366237482117,
+    "f_full_150": 0.9921372408863474,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J025": {
+    "ref_bpm": 90.90909090908747,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.60)"
+    ],
+    "support": 0.5667957441182215,
+    "stability": 0.04168155938369719,
+    "coverage": 0.5957446808510638,
+    "full_bpm": 91.89586839976279,
+    "two_band_bpm": 91.89586839976279,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.6395039858281666,
+    "f_two": 0.5097690941385435,
+    "f_full_150": 0.7865367581930913,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J026": {
+    "ref_bpm": 200.0000000000019,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5984466087044791,
+    "stability": 0.02041139233258571,
+    "coverage": 0.7058823529411765,
+    "full_bpm": 101.26052751762239,
+    "two_band_bpm": 101.26052751762239,
+    "level_bpm": 101.26052751762239,
+    "f_full": 0.4552529182879378,
+    "f_two": 0.5572815533980582,
+    "f_full_150": 0.6575875486381323,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J027": {
+    "ref_bpm": 61.855670103092855,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.27)"
+    ],
+    "support": 0.5154609978077365,
+    "stability": 0.06039501671086525,
+    "coverage": 0.2727272727272727,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.5664233576642336,
+    "f_two": 0.5430656934306569,
+    "f_full_150": 0.621897810218978,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J028": {
+    "ref_bpm": 142.85714285714226,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6209268044452627,
+    "stability": 0.02069632472605333,
+    "coverage": 0.8269230769230769,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 71.6020056742378,
+    "f_full": 0.7122736418511065,
+    "f_two": 0.5599999999999999,
+    "f_full_150": 0.8329979879275653,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J029": {
+    "ref_bpm": 157.89473684210716,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.36)"
+    ],
+    "support": 0.6777121666052044,
+    "stability": 0.35899930925648615,
+    "coverage": 0.4166666666666667,
+    "full_bpm": 105.56063286183155,
+    "two_band_bpm": 105.56063286183155,
+    "level_bpm": 53.51710219144448,
+    "f_full": 0.3747645951035781,
+    "f_two": 0.37113402061855677,
+    "f_full_150": 0.4726930320150659,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J030": {
+    "ref_bpm": 93.74999999999784,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.55)"
+    ],
+    "support": 0.6736799566044138,
+    "stability": 0.06039501670341606,
+    "coverage": 0.5517241379310345,
+    "full_bpm": 97.13559075160376,
+    "two_band_bpm": 97.13559075160376,
+    "level_bpm": 97.13559075160376,
+    "f_full": 0.5595567867036012,
+    "f_two": 0.514442916093535,
+    "f_full_150": 0.7091412742382271,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J031": {
+    "ref_bpm": 90.90909090909065,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.8069235249777296,
+    "stability": 0.04054177498223797,
+    "coverage": 0.6,
+    "full_bpm": 90.63071082366389,
+    "two_band_bpm": 90.63071082366389,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.45503791982665226,
+    "f_two": 0.8614718614718615,
+    "f_full_150": 0.6695557963163598,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J032": {
+    "ref_bpm": 59.40594059405994,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5705060397237475,
+    "stability": 0.020411392330372806,
+    "coverage": 0.7951807228915663,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.5869346733668342,
+    "f_two": 0.6192384769539078,
+    "f_full_150": 0.6331658291457287,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J033": {
+    "ref_bpm": 146.34146341463537,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.60)"
+    ],
+    "support": 0.8129893301434925,
+    "stability": 0.041681559389640195,
+    "coverage": 0.5967741935483871,
+    "full_bpm": 147.23002409998003,
+    "two_band_bpm": 147.23002409998003,
+    "level_bpm": 147.23002409998003,
+    "f_full": 0.9731543624161074,
+    "f_two": 0.7271200671704451,
+    "f_full_150": 0.9832214765100671,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J034": {
+    "ref_bpm": 160.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0623383989823436,
+    "stability": 0.020411392331806482,
+    "coverage": 0.7674418604651163,
+    "full_bpm": 107.03420438288896,
+    "two_band_bpm": 107.03420438288896,
+    "level_bpm": 107.03420438288896,
+    "f_full": 0.38986354775828463,
+    "f_two": 0.3776768332251785,
+    "f_full_150": 0.4613385315139701,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J035": {
+    "ref_bpm": 136.36363636363706,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.6427156287494412,
+    "stability": 0.04168155938887619,
+    "coverage": 0.6233766233766234,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.9159544159544161,
+    "f_two": 0.8612099644128114,
+    "f_full_150": 0.9586894586894587,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J036": {
+    "ref_bpm": 136.36363636363706,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.5289374606259666,
+    "stability": 0.04054177497733828,
+    "coverage": 0.6111111111111112,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 67.73962498900217,
+    "f_full": 0.6605128205128205,
+    "f_two": 0.8586065573770492,
+    "f_full_150": 0.8266666666666668,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_J037": {
+    "ref_bpm": 218.18181818182495,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5006870854658475,
+    "stability": 0.020696324723036202,
+    "coverage": 0.8235294117647058,
+    "full_bpm": 110.04334545117949,
+    "two_band_bpm": 110.04334545117949,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.5291607396870556,
+    "f_two": 0.5903954802259886,
+    "f_full_150": 0.6600284495021338,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J038": {
+    "ref_bpm": 124.99999999999989,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6742560334782893,
+    "stability": 0.020411392329874555,
+    "coverage": 0.9555555555555556,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.7684210526315789,
+    "f_two": 0.7191601049868767,
+    "f_full_150": 0.8342105263157895,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J039": {
+    "ref_bpm": 100.00000000000095,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0337207263749273,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.9298245614035088,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.9764397905759162,
+    "f_two": 0.9738219895287957,
+    "f_full_150": 0.9973821989528796,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J040": {
+    "ref_bpm": 126.31578947369329,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6534520881359096,
+    "stability": 0.020696324724804253,
+    "coverage": 0.7876106194690266,
+    "full_bpm": 126.40660989814036,
+    "two_band_bpm": 126.40660989814036,
+    "level_bpm": 126.40660989814036,
+    "f_full": 0.7532333160889809,
+    "f_two": 0.03937823834196891,
+    "f_full_150": 0.7863424728401448,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J041": {
+    "ref_bpm": 214.28571428571342,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6673558244986848,
+    "stability": 0.02069632472265206,
+    "coverage": 0.8444444444444444,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.5002600104004161,
+    "f_two": 0.5390218522372529,
+    "f_full_150": 0.6635465418616745,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J042": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3856743659841746,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9518072289156626,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9541697971450038,
+    "f_two": 0.9452363090772693,
+    "f_full_150": 0.9646882043576258,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J043": {
+    "ref_bpm": 122.44897959183446,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.222904943529346,
+    "stability": 1.2226934628395909e-11,
+    "coverage": 0.9027777777777778,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.9796264855687606,
+    "f_two": 0.9864176570458405,
+    "f_full_150": 0.9932088285229203,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J044": {
+    "ref_bpm": 74.53416149068391,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.27590088260613704,
+    "stability": 0.09539732466138734,
+    "coverage": 0.34375,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.28028503562945367,
+    "f_two": 0.25118483412322273,
+    "f_full_150": 0.4798099762470309,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_J045": {
+    "ref_bpm": 107.14285714285943,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1664687898908328,
+    "stability": 1.3660996798343377e-11,
+    "coverage": 0.9230769230769231,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.6507592190889371,
+    "f_two": 0.5995670995670996,
+    "f_full_150": 0.665943600867679,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J046": {
+    "ref_bpm": 153.846153846148,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4489686189528614,
+    "stability": 9.794489836537433e-12,
+    "coverage": 0.8979591836734694,
+    "full_bpm": 151.36922347609533,
+    "two_band_bpm": 151.36922347609533,
+    "level_bpm": 151.36922347609533,
+    "f_full": 0.9871668311944718,
+    "f_two": 0.9911154985192497,
+    "f_full_150": 0.9950641658440277,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J047": {
+    "ref_bpm": 122.44897959183623,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0319009636362533,
+    "stability": 0.01027643552127742,
+    "coverage": 1.0,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.9410456062291435,
+    "f_two": 0.9432703003337042,
+    "f_full_150": 0.9944382647385984,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J048": {
+    "ref_bpm": 113.20754716981126,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.044966248708628,
+    "stability": 1.2924090482973057e-11,
+    "coverage": 0.8135593220338984,
+    "full_bpm": 114.71641984126619,
+    "two_band_bpm": 114.71641984126619,
+    "level_bpm": 114.71641984126619,
+    "f_full": 0.8200000000000001,
+    "f_two": 0.9899888765294772,
+    "f_full_150": 0.9955555555555555,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J049": {
+    "ref_bpm": 115.38461538461627,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2639074970923097,
+    "stability": 1.2746160710140932e-11,
+    "coverage": 0.9772727272727273,
+    "full_bpm": 116.31780138562485,
+    "two_band_bpm": 116.31780138562485,
+    "level_bpm": 116.31780138562485,
+    "f_full": 0.9518248175182481,
+    "f_two": 0.9282576866764275,
+    "f_full_150": 0.981021897810219,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_J050": {
+    "ref_bpm": 157.89473684210716,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1603757501515084,
+    "stability": 9.395502667288861e-12,
+    "coverage": 0.8135593220338984,
+    "full_bpm": 157.79723271893747,
+    "two_band_bpm": 157.79723271893747,
+    "level_bpm": 157.79723271893747,
+    "f_full": 0.999203187250996,
+    "f_two": 0.8289578361177407,
+    "f_full_150": 0.999203187250996,
+    "oct_full": true,
+    "oct_level": true
+   }
+  }
+ },
+ "RWC-R": {
+  "aggregate": {
+   "n": 15,
+   "f_full": 0.8091421952063029,
+   "f_two": 0.9057116296866714,
+   "f_full_150": 0.8389005257754983,
+   "oct_full": 0.8666666666666667,
+   "oct_level": 0.5333333333333333,
+   "status": {
+    "eligible": 15,
+    "conditional": 0,
+    "excluded": 0
+   }
+  },
+  "per_track": {
+   "RWC_R001": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5200649899297014,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9666666666666667,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9856850715746422,
+    "f_two": 0.9919354838709677,
+    "f_full_150": 0.9856850715746422,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R002": {
+    "ref_bpm": 103.44827586206927,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.646018494392639,
+    "stability": 1.4241121421227578e-11,
+    "coverage": 1.0,
+    "full_bpm": 104.10734843535468,
+    "two_band_bpm": 104.10734843535468,
+    "level_bpm": 104.10734843535468,
+    "f_full": 0.997690531177829,
+    "f_two": 0.9977011494252873,
+    "f_full_150": 0.997690531177829,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R003": {
+    "ref_bpm": 75.0000000000001,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.22099545096365,
+    "stability": 1.9862713903908935e-11,
+    "coverage": 0.6190476190476191,
+    "full_bpm": 74.64263932294459,
+    "two_band_bpm": 74.64263932294459,
+    "level_bpm": 74.6426393229446,
+    "f_full": 0.9493087557603687,
+    "f_two": 0.9032258064516129,
+    "f_full_150": 0.9723502304147467,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R004": {
+    "ref_bpm": 69.76744186046517,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1438216166730586,
+    "stability": 2.1288329656139782e-11,
+    "coverage": 0.8,
+    "full_bpm": 69.64404506368993,
+    "two_band_bpm": 69.64404506368993,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.9896907216494845,
+    "f_two": 0.9379310344827586,
+    "f_full_150": 0.9965635738831615,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_R005": {
+    "ref_bpm": 130.4347826086954,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3234039379447606,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 0.9354838709677419,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 64.98019170849884,
+    "f_full": 0.8807339449541285,
+    "f_two": 0.9742647058823529,
+    "f_full_150": 0.9871559633027522,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_R006": {
+    "ref_bpm": 115.38461538461549,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.517960083008619,
+    "stability": 1.2924090482973057e-11,
+    "coverage": 0.9642857142857143,
+    "full_bpm": 114.71641984126619,
+    "two_band_bpm": 114.71641984126619,
+    "level_bpm": 114.71641984126619,
+    "f_full": 0.2645739910313901,
+    "f_two": 0.9732142857142856,
+    "f_full_150": 0.273542600896861,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R007": {
+    "ref_bpm": 99.99999999999991,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3850427083279067,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.92,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.6004962779156328,
+    "f_two": 0.9478908188585607,
+    "f_full_150": 0.6203473945409429,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R008": {
+    "ref_bpm": 130.4347826086954,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5740567031843935,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 1.0,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 64.98019170849884,
+    "f_full": 0.9849056603773584,
+    "f_two": 0.9905482041587901,
+    "f_full_150": 0.9962264150943396,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_R009": {
+    "ref_bpm": 100.00000000000006,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5033390681990202,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 1.0,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.9900990099009901,
+    "f_two": 0.9782178217821782,
+    "f_full_150": 0.994059405940594,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R010": {
+    "ref_bpm": 115.38461538461627,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4702827310523399,
+    "stability": 1.2746160710140932e-11,
+    "coverage": 0.9642857142857143,
+    "full_bpm": 116.31780138562485,
+    "two_band_bpm": 116.31780138562485,
+    "level_bpm": 116.31780138562485,
+    "f_full": 0.5100182149362477,
+    "f_two": 0.9799635701275045,
+    "f_full_150": 0.5355191256830601,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R011": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.5670032629926205,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 1.0,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.974155069582505,
+    "f_two": 0.9742574257425743,
+    "f_full_150": 0.9980119284294234,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_R012": {
+    "ref_bpm": 200.0000000000019,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4399688689233225,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.9655172413793104,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.6033333333333334,
+    "f_two": 0.49169435215946855,
+    "f_full_150": 0.66,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_R013": {
+    "ref_bpm": 69.76744186046517,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7380088196742172,
+    "stability": 0.02055385852712631,
+    "coverage": 0.6428571428571429,
+    "full_bpm": 69.64404506368993,
+    "two_band_bpm": 69.64404506368993,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.894736842105263,
+    "f_two": 0.9097744360902257,
+    "f_full_150": 0.9624060150375939,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_R014": {
+    "ref_bpm": 181.81818181818178,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.565401702849209,
+    "stability": 1.635875274985379e-11,
+    "coverage": 0.9655172413793104,
+    "full_bpm": 90.63071082366389,
+    "two_band_bpm": 90.63071082366389,
+    "level_bpm": 90.63071082366389,
+    "f_full": 0.6556169429097606,
+    "f_two": 0.6568265682656826,
+    "f_full_150": 0.6593001841620626,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_R015": {
+    "ref_bpm": 80.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7452247115143198,
+    "stability": 1.8532567373820517e-11,
+    "coverage": 0.8,
+    "full_bpm": 80.0,
+    "two_band_bpm": 80.0,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.8560885608856089,
+    "f_two": 0.8782287822878229,
+    "f_full_150": 0.9446494464944649,
+    "oct_full": true,
+    "oct_level": false
+   }
+  }
+ },
+ "RWC-G": {
+  "aggregate": {
+   "n": 102,
+   "f_full": 0.6218373490509632,
+   "f_two": 0.6543678992193233,
+   "f_full_150": 0.6991119195798611,
+   "oct_full": 0.6078431372549019,
+   "oct_level": 0.5784313725490197,
+   "status": {
+    "eligible": 61,
+    "conditional": 15,
+    "excluded": 26
+   }
+  },
+  "per_track": {
+   "RWC_G001": {
+    "ref_bpm": 115.38461538461509,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.139052023971012,
+    "stability": 1.2924090482973057e-11,
+    "coverage": 0.872093023255814,
+    "full_bpm": 114.71641984126619,
+    "two_band_bpm": 114.71641984126619,
+    "level_bpm": 114.71641984126619,
+    "f_full": 0.9819277108433736,
+    "f_two": 0.9819277108433736,
+    "f_full_150": 0.9924698795180722,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G002": {
+    "ref_bpm": 82.19178082191776,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9583091110531664,
+    "stability": 1.8025793344404195e-11,
+    "coverage": 0.7142857142857143,
+    "full_bpm": 82.24910613248532,
+    "two_band_bpm": 82.24910613248532,
+    "level_bpm": 82.24910613248532,
+    "f_full": 0.9726618705035971,
+    "f_two": 0.9669064748201438,
+    "f_full_150": 0.981294964028777,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G003": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0060837032602847,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 1.0,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9494949494949494,
+    "f_two": 0.8080808080808081,
+    "f_full_150": 0.9876543209876543,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G004": {
+    "ref_bpm": 75.00000000000027,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0470279676821082,
+    "stability": 1.9862713903908935e-11,
+    "coverage": 0.881578947368421,
+    "full_bpm": 74.64263932294459,
+    "two_band_bpm": 74.64263932294459,
+    "level_bpm": 74.64263932294459,
+    "f_full": 0.9345794392523364,
+    "f_two": 0.9324503311258278,
+    "f_full_150": 0.9612817089452603,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G005": {
+    "ref_bpm": 77.92207792207833,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.45)"
+    ],
+    "support": 1.0142851445750312,
+    "stability": 0.446769434853757,
+    "coverage": 0.4835164835164835,
+    "full_bpm": 77.81239579298284,
+    "two_band_bpm": 77.81239579298284,
+    "level_bpm": 77.81239579298284,
+    "f_full": 0.9426751592356688,
+    "f_two": 0.9575371549893843,
+    "f_full_150": 0.959660297239915,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G006": {
+    "ref_bpm": 75.94936708860835,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.42)"
+    ],
+    "support": 1.434064437771103,
+    "stability": 9.794489836537433e-12,
+    "coverage": 0.423728813559322,
+    "full_bpm": 75.68461173804766,
+    "two_band_bpm": 75.68461173804766,
+    "level_bpm": 75.68461173804766,
+    "f_full": 0.9916247906197655,
+    "f_two": 0.9768211920529801,
+    "f_full_150": 0.9949748743718593,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G007": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.152960645207807,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9841269841269841,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9900596421471173,
+    "f_two": 0.985133795837463,
+    "f_full_150": 0.9900596421471173,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G008": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9995391741784753,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.74,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9675810473815462,
+    "f_two": 0.5962732919254657,
+    "f_full_150": 0.9800498753117207,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G009": {
+    "ref_bpm": 113.20754716981108,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0480594978941709,
+    "stability": 1.3104504062873031e-11,
+    "coverage": 0.9411764705882353,
+    "full_bpm": 113.13708498984761,
+    "two_band_bpm": 113.13708498984761,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.9718670076726342,
+    "f_two": 0.9744245524296675,
+    "f_full_150": 0.9948849104859334,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G010": {
+    "ref_bpm": 146.34146341463028,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2113842995172814,
+    "stability": 1.021042029949376e-11,
+    "coverage": 0.875,
+    "full_bpm": 145.20306485074573,
+    "two_band_bpm": 145.20306485074573,
+    "level_bpm": 145.20306485074573,
+    "f_full": 0.17335766423357665,
+    "f_two": 0.16393442622950818,
+    "f_full_150": 0.3375912408759124,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G011": {
+    "ref_bpm": 139.53488372092917,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9960032258141178,
+    "stability": 0.020696324725904637,
+    "coverage": 0.6216216216216216,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.9567099567099567,
+    "f_two": 0.558675305975522,
+    "f_full_150": 0.9812409812409811,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G012": {
+    "ref_bpm": 124.99999999999527,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.130554646308165,
+    "stability": 1.2058602806227773e-11,
+    "coverage": 0.9795918367346939,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.9617755856966708,
+    "f_two": 0.9655172413793103,
+    "f_full_150": 0.9815043156596794,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G013": {
+    "ref_bpm": 100.00000000000095,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.393294937110037,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.7962962962962963,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 1.0,
+    "f_two": 0.7922971114167814,
+    "f_full_150": 1.0,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G014": {
+    "ref_bpm": 100.00000000000095,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.235996109857286,
+    "stability": 1.4845881477604744e-11,
+    "coverage": 0.9333333333333333,
+    "full_bpm": 99.86644391212894,
+    "two_band_bpm": 99.86644391212894,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.96742671009772,
+    "f_two": 0.975609756097561,
+    "f_full_150": 0.9869706840390878,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G015": {
+    "ref_bpm": 93.75000000000003,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.34)"
+    ],
+    "support": 0.9649316164613372,
+    "stability": 0.3374506517966177,
+    "coverage": 0.4868421052631579,
+    "full_bpm": 94.47941291436243,
+    "two_band_bpm": 94.47941291436243,
+    "level_bpm": 94.47941291436243,
+    "f_full": 0.5446985446985447,
+    "f_two": 0.9708939708939709,
+    "f_full_150": 0.5654885654885655,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G016": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2418903814619786,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.6739130434782609,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.677376171352075,
+    "f_two": 0.9853137516688919,
+    "f_full_150": 0.7630522088353414,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G017": {
+    "ref_bpm": 130.4347826086954,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3023771619800748,
+    "stability": 2.281626678715147e-11,
+    "coverage": 0.6,
+    "full_bpm": 64.98019170849885,
+    "two_band_bpm": 64.98019170849885,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.6451612903225807,
+    "f_two": 0.6621392190152802,
+    "f_full_150": 0.6655348047538201,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_G018": {
+    "ref_bpm": 130.4347826086954,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3075997833323163,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 0.9111111111111111,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.12207792207792209,
+    "f_two": 0.8979591836734694,
+    "f_full_150": 0.13506493506493505,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G019": {
+    "ref_bpm": 130.43478260869338,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.393534269428995,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 0.8148148148148148,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.8386411889596603,
+    "f_two": 0.9282700421940929,
+    "f_full_150": 0.8959660297239915,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G020": {
+    "ref_bpm": 139.53488372093034,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.80870612754356,
+    "stability": 2.1288329656139782e-11,
+    "coverage": 0.7948717948717948,
+    "full_bpm": 69.64404506368993,
+    "two_band_bpm": 69.64404506368993,
+    "level_bpm": 139.28809012737986,
+    "f_full": 0.6366906474820144,
+    "f_two": 0.6521739130434783,
+    "f_full_150": 0.6402877697841727,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_G021": {
+    "ref_bpm": 142.85714285714226,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3419066803605488,
+    "stability": 1.0497474285877277e-11,
+    "coverage": 0.8163265306122449,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 141.23247940650478,
+    "f_full": 0.5864978902953586,
+    "f_two": 0.8713080168776373,
+    "f_full_150": 0.6983122362869199,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G022": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2572876366139536,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9850746268656716,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9595588235294118,
+    "f_two": 0.9577205882352942,
+    "f_full_150": 0.9871323529411765,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G023": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2051257577913819,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 1.0,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9917657822506862,
+    "f_two": 0.9899543378995433,
+    "f_full_150": 0.9990850869167429,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G024": {
+    "ref_bpm": 130.43478260869338,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7259884767584678,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 0.8813559322033898,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.9278752436647174,
+    "f_two": 0.9172346640701071,
+    "f_full_150": 0.9668615984405458,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G025": {
+    "ref_bpm": 117.64705882352823,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8594272289137976,
+    "stability": 1.2570680549070776e-11,
+    "coverage": 0.7966101694915254,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.9578378378378378,
+    "f_two": 0.9194414607948442,
+    "f_full_150": 0.9989189189189189,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G026": {
+    "ref_bpm": 120.0,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.50)"
+    ],
+    "support": 0.8640152787816695,
+    "stability": 0.5010113927093024,
+    "coverage": 0.4642857142857143,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.93007769145394,
+    "f_two": 0.9590254706533776,
+    "f_full_150": 0.9988901220865705,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G027": {
+    "ref_bpm": 93.74999999999991,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0423294374918766,
+    "stability": 1.5692364549855298e-11,
+    "coverage": 0.8269230769230769,
+    "full_bpm": 94.47941291436243,
+    "two_band_bpm": 94.47941291436243,
+    "level_bpm": 94.47941291436243,
+    "f_full": 0.8090909090909092,
+    "f_two": 0.6204819277108433,
+    "f_full_150": 0.9,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G028": {
+    "ref_bpm": 115.38461538461311,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.797953132899666,
+    "stability": 0.020696324723592778,
+    "coverage": 0.9183673469387755,
+    "full_bpm": 114.71641984126619,
+    "two_band_bpm": 114.71641984126619,
+    "level_bpm": 58.15890069281242,
+    "f_full": 0.9287598944591029,
+    "f_two": 0.9445910290237468,
+    "f_full_150": 0.978891820580475,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_G029": {
+    "ref_bpm": 203.3898305084832,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7451074799569619,
+    "stability": 1.4439920067892618e-11,
+    "coverage": 0.9,
+    "full_bpm": 102.67407180503234,
+    "two_band_bpm": 102.67407180503234,
+    "level_bpm": 102.67407180503234,
+    "f_full": 0.524390243902439,
+    "f_two": 0.586080586080586,
+    "f_full_150": 0.6634146341463415,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G030": {
+    "ref_bpm": 214.2857142857148,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3210673419402754,
+    "stability": 1.385169720705972e-11,
+    "coverage": 0.9787234042553191,
+    "full_bpm": 107.03420438288896,
+    "two_band_bpm": 107.03420438288896,
+    "level_bpm": 107.03420438288896,
+    "f_full": 0.640926640926641,
+    "f_two": 0.6634522661523625,
+    "f_full_150": 0.666023166023166,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G031": {
+    "ref_bpm": 272.7272727272741,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.5944172207390263,
+    "stability": 0.04168155938887619,
+    "coverage": 0.6190476190476191,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.556390977443609,
+    "f_two": 0.563835932986713,
+    "f_full_150": 0.6639676113360323,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G032": {
+    "ref_bpm": 90.90909090909138,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8286326554209313,
+    "stability": 0.020411392334279507,
+    "coverage": 0.9545454545454546,
+    "full_bpm": 90.63071082366389,
+    "two_band_bpm": 90.63071082366389,
+    "level_bpm": 90.63071082366389,
+    "f_full": 0.9192546583850932,
+    "f_two": 0.9137931034482759,
+    "f_full_150": 0.9565217391304349,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G033": {
+    "ref_bpm": 166.66666666666694,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8639394711261976,
+    "stability": 0.020411392335678614,
+    "coverage": 0.7916666666666666,
+    "full_bpm": 83.39726086728972,
+    "two_band_bpm": 83.39726086728972,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.1506172839506173,
+    "f_two": 0.311495673671199,
+    "f_full_150": 0.5456790123456791,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G034": {
+    "ref_bpm": 109.09090909090965,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1747532431681593,
+    "stability": 0.02041139233161853,
+    "coverage": 0.9859154929577465,
+    "full_bpm": 108.52834619581374,
+    "two_band_bpm": 108.52834619581374,
+    "level_bpm": 108.52834619581374,
+    "f_full": 0.9857278782112274,
+    "f_two": 0.978240302743614,
+    "f_full_150": 0.9971455756422454,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G035": {
+    "ref_bpm": 122.44897959183801,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.47)"
+    ],
+    "support": 0.7817921209950935,
+    "stability": 2.411703424982983e-11,
+    "coverage": 0.46808510638297873,
+    "full_bpm": 122.95001450304099,
+    "two_band_bpm": 122.95001450304099,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.9549549549549549,
+    "f_two": 0.9651612903225806,
+    "f_full_150": 0.9703989703989704,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G036": {
+    "ref_bpm": 74.07407407407386,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.400499897814547,
+    "stability": 2.0139987057221915e-11,
+    "coverage": 0.8461538461538461,
+    "full_bpm": 73.61501204999,
+    "two_band_bpm": 73.61501204999,
+    "level_bpm": 147.23002409998003,
+    "f_full": 0.9907407407407407,
+    "f_two": 0.9694189602446484,
+    "f_full_150": 0.9938271604938271,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_G037": {
+    "ref_bpm": 113.20754716981108,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1539008840381375,
+    "stability": 0.02041139233106994,
+    "coverage": 1.0,
+    "full_bpm": 113.13708498984761,
+    "two_band_bpm": 113.13708498984761,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.9220917822838848,
+    "f_two": 0.7859424920127795,
+    "f_full_150": 0.9306296691568836,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G038": {
+    "ref_bpm": 166.66666666666694,
+    "status": "conditional",
+    "reasons": [
+     "inconsistent tempo (coverage 0.58)"
+    ],
+    "support": 1.028457444413613,
+    "stability": 0.020553858527237318,
+    "coverage": 0.5833333333333334,
+    "full_bpm": 111.57949330803243,
+    "two_band_bpm": 111.57949330803243,
+    "level_bpm": 55.78974665401621,
+    "f_full": 0.3955307262569832,
+    "f_two": 0.3955307262569832,
+    "f_full_150": 0.4625698324022347,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G039": {
+    "ref_bpm": 124.99999999999989,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1288562300302967,
+    "stability": 1.1892588457998559e-11,
+    "coverage": 0.803921568627451,
+    "full_bpm": 124.66633274567998,
+    "two_band_bpm": 124.66633274567998,
+    "level_bpm": 124.66633274567998,
+    "f_full": 0.9763593380614657,
+    "f_two": 0.9717647058823529,
+    "f_full_150": 0.9976359338061466,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G040": {
+    "ref_bpm": 130.43478260869338,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0477028378207034,
+    "stability": 1.1407971274926669e-11,
+    "coverage": 0.660377358490566,
+    "full_bpm": 129.96038341699767,
+    "two_band_bpm": 129.96038341699767,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.721132897603486,
+    "f_two": 0.7792207792207791,
+    "f_full_150": 0.8779956427015251,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G041": {
+    "ref_bpm": 111.11111111111275,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2262912617211663,
+    "stability": 1.3287436122495426e-11,
+    "coverage": 0.9344262295081968,
+    "full_bpm": 111.57949330803243,
+    "two_band_bpm": 111.57949330803243,
+    "level_bpm": 111.57949330803243,
+    "f_full": 0.3570646221248631,
+    "f_two": 0.9824945295404814,
+    "f_full_150": 0.9112814895947425,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G042": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2123428310671869,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 1.0,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.9677419354838709,
+    "f_two": 0.39495798319327735,
+    "f_full_150": 0.9985974754558204,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G043": {
+    "ref_bpm": 149.99999999999986,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.37)"
+    ],
+    "support": 1.1686743844057943,
+    "stability": 0.37446825199801625,
+    "coverage": 0.4888888888888889,
+    "full_bpm": 74.64263932294459,
+    "two_band_bpm": 74.64263932294459,
+    "level_bpm": 99.86644391212894,
+    "f_full": 0.4742268041237113,
+    "f_two": 0.4005891016200295,
+    "f_full_150": 0.4771723122238586,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G044": {
+    "ref_bpm": 80.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4168995060840608,
+    "stability": 9.266152005635671e-12,
+    "coverage": 0.8958333333333334,
+    "full_bpm": 160.0,
+    "two_band_bpm": 160.0,
+    "level_bpm": 80.0,
+    "f_full": 0.6666666666666667,
+    "f_two": 0.6675291073738681,
+    "f_full_150": 0.6666666666666667,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_G045": {
+    "ref_bpm": 65.2173913043477,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.21118674802087,
+    "stability": 2.281626678715147e-11,
+    "coverage": 0.75,
+    "full_bpm": 64.98019170849885,
+    "two_band_bpm": 64.98019170849885,
+    "level_bpm": 64.98019170849884,
+    "f_full": 0.04073319755600815,
+    "f_two": 0.07302231237322515,
+    "f_full_150": 0.2240325865580448,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G046": {
+    "ref_bpm": 39.473684210526166,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.22)"
+    ],
+    "support": 0.24945095076513782,
+    "stability": 0.22046018110291193,
+    "coverage": 0.2972972972972973,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.3737373737373737,
+    "f_two": 0.36040609137055835,
+    "f_full_150": 0.44949494949494956,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G047": {
+    "ref_bpm": 57.692307692307445,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.6361138136417449,
+    "stability": 1.2924090482973057e-11,
+    "coverage": 0.9130434782608695,
+    "full_bpm": 114.71641984126619,
+    "two_band_bpm": 114.71641984126619,
+    "level_bpm": 114.71641984126619,
+    "f_full": 0.5746268656716419,
+    "f_two": 0.5913370998116761,
+    "f_full_150": 0.6380597014925373,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G048": {
+    "ref_bpm": 61.224489795918565,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.7637710346541134,
+    "stability": 0.020696324723951227,
+    "coverage": 0.9534883720930233,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.6901408450704224,
+    "f_two": 0.695957820738137,
+    "f_full_150": 0.7570422535211268,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G049": {
+    "ref_bpm": 109.09090909090824,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 1.0358330039106012,
+    "stability": 0.04054177497964996,
+    "coverage": 0.625,
+    "full_bpm": 110.04334545117949,
+    "two_band_bpm": 110.04334545117949,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.3385490753911806,
+    "f_two": 0.4517045454545455,
+    "f_full_150": 0.37268847795163584,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G050": {
+    "ref_bpm": 162.16216216216017,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.36)"
+    ],
+    "support": 0.5190773341325043,
+    "stability": 0.35899930925633955,
+    "coverage": 0.264,
+    "full_bpm": 113.13708498984761,
+    "two_band_bpm": 113.13708498984761,
+    "level_bpm": 114.71641984126619,
+    "f_full": 0.3829588014981273,
+    "f_two": 0.36925960637300836,
+    "f_full_150": 0.5599250936329587,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G051": {
+    "ref_bpm": 93.750000000002,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.08)",
+     "inconsistent tempo (coverage 0.47)"
+    ],
+    "support": 0.8504270917234037,
+    "stability": 0.07997493297887256,
+    "coverage": 0.47019867549668876,
+    "full_bpm": 95.79829636951429,
+    "two_band_bpm": 95.79829636951429,
+    "level_bpm": 95.79829636951429,
+    "f_full": 0.6709608158883522,
+    "f_two": 0.6254701773240193,
+    "f_full_150": 0.7976382179280731,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G052": {
+    "ref_bpm": 230.76923076923885,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.53)"
+    ],
+    "support": 0.5740330538633672,
+    "stability": 0.06295973700994215,
+    "coverage": 0.5309734513274337,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.5296477931341952,
+    "f_two": 0.526972804279982,
+    "f_full_150": 0.6500222915737851,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G053": {
+    "ref_bpm": 130.43478260870145,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.15)"
+    ],
+    "support": 0.5381739201774469,
+    "stability": 0.1510845247853754,
+    "coverage": 0.3813559322033898,
+    "full_bpm": 128.17118041433952,
+    "two_band_bpm": 128.17118041433952,
+    "level_bpm": 128.17118041433952,
+    "f_full": 0.5901472828847131,
+    "f_two": 0.5798276735935124,
+    "f_full_150": 0.7618080243778569,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G054": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.9613455926662345,
+    "stability": 0.020696324723951227,
+    "coverage": 0.8703703703703703,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 117.9415373832881,
+    "f_full": 0.8389339513325608,
+    "f_two": 0.9534883720930232,
+    "f_full_150": 0.8667439165701043,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G055": {
+    "ref_bpm": 101.6949152542367,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.2120028212402392,
+    "stability": 1.464149384024801e-11,
+    "coverage": 1.0,
+    "full_bpm": 101.26052751762239,
+    "two_band_bpm": 101.26052751762239,
+    "level_bpm": 101.26052751762239,
+    "f_full": 0.8336673346693387,
+    "f_two": 0.9523809523809523,
+    "f_full_150": 0.8537074148296593,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G056": {
+    "ref_bpm": 107.14285714285671,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.29)"
+    ],
+    "support": 0.8361315400115015,
+    "stability": 0.28780344226281623,
+    "coverage": 0.4489795918367347,
+    "full_bpm": 110.04334545117949,
+    "two_band_bpm": 110.04334545117949,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.5826538176426983,
+    "f_two": 0.5454545454545454,
+    "f_full_150": 0.6819866567828021,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G057": {
+    "ref_bpm": 89.55223880597183,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.23)"
+    ],
+    "support": 0.4351870229699055,
+    "stability": 0.2272153999028846,
+    "coverage": 0.36585365853658536,
+    "full_bpm": 91.89586839976279,
+    "two_band_bpm": 91.89586839976279,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.4631422189128816,
+    "f_two": 0.29398663697104677,
+    "f_full_150": 0.5420699925539837,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_G058A": {
+    "ref_bpm": 122.44897959183623,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.958413008671234,
+    "stability": 0.020696324725129916,
+    "coverage": 0.9047619047619048,
+    "full_bpm": 131.77456276281168,
+    "two_band_bpm": 131.77456276281168,
+    "level_bpm": 131.77456276281168,
+    "f_full": 0.2603550295857988,
+    "f_two": 0.24927536231884057,
+    "f_full_150": 0.6627218934911242,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G058B": {
+    "ref_bpm": 214.28571428571342,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.58)"
+    ],
+    "support": 0.9466437316278798,
+    "stability": 0.04054177497983265,
+    "coverage": 0.5833333333333334,
+    "full_bpm": 105.56063286183155,
+    "two_band_bpm": 105.56063286183155,
+    "level_bpm": 105.56063286183155,
+    "f_full": 0.5537190082644629,
+    "f_two": 0.5668016194331984,
+    "f_full_150": 0.6363636363636365,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G058C": {
+    "ref_bpm": 65.2173913043477,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8945400225497702,
+    "stability": 0.020696324724126466,
+    "coverage": 0.6842105263157895,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.18699186991869918,
+    "f_two": 0.20634920634920637,
+    "f_full_150": 0.4065040650406504,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G059": {
+    "ref_bpm": 139.534883720928,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.734952118646284,
+    "stability": 0.041681559389188175,
+    "coverage": 0.7083333333333334,
+    "full_bpm": 141.23247940650478,
+    "two_band_bpm": 141.23247940650478,
+    "level_bpm": 141.23247940650478,
+    "f_full": 0.9154302670623146,
+    "f_two": 0.8290155440414508,
+    "f_full_150": 0.9584569732937684,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G060": {
+    "ref_bpm": 60.75949367088625,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.33)"
+    ],
+    "support": 0.673944956019866,
+    "stability": 0.06039501670009191,
+    "coverage": 0.3333333333333333,
+    "full_bpm": 128.17118041433952,
+    "two_band_bpm": 128.17118041433952,
+    "level_bpm": 128.17118041433952,
+    "f_full": 0.34624145785877,
+    "f_two": 0.3981831945495836,
+    "f_full_150": 0.4829157175398633,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G061": {
+    "ref_bpm": 64.5161290322576,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.08)",
+     "inconsistent tempo (coverage 0.34)"
+    ],
+    "support": 0.47542563177089864,
+    "stability": 0.07997493297588266,
+    "coverage": 0.34065934065934067,
+    "full_bpm": 131.77456276281168,
+    "two_band_bpm": 131.77456276281168,
+    "level_bpm": 121.25732532083185,
+    "f_full": 0.3753169907016061,
+    "f_two": 0.3942712721145745,
+    "f_full_150": 0.5038038884192729,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G062": {
+    "ref_bpm": 96.77419354838695,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)",
+     "inconsistent tempo (coverage 0.59)"
+    ],
+    "support": 0.8282673644257411,
+    "stability": 0.040541774981186995,
+    "coverage": 0.5925925925925926,
+    "full_bpm": 97.13559075160376,
+    "two_band_bpm": 97.13559075160376,
+    "level_bpm": 97.13559075160376,
+    "f_full": 0.8158640226628895,
+    "f_two": 0.8068181818181818,
+    "f_full_150": 0.8781869688385269,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G063": {
+    "ref_bpm": 127.65957446808156,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.15)"
+    ],
+    "support": 0.22975859801350676,
+    "stability": 0.15108452478519008,
+    "coverage": 0.2911392405063291,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.5116640746500777,
+    "f_two": 0.5209302325581396,
+    "f_full_150": 0.6811819595645411,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G064": {
+    "ref_bpm": 136.36363636363487,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.177177784175358,
+    "stability": 2.1886826065880863e-11,
+    "coverage": 0.6122448979591837,
+    "full_bpm": 67.73962498900217,
+    "two_band_bpm": 67.73962498900217,
+    "level_bpm": 67.73962498900217,
+    "f_full": 0.6354009077155824,
+    "f_two": 0.6263237518910741,
+    "f_full_150": 0.6505295007564296,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G065": {
+    "ref_bpm": 149.99999999999787,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.27)"
+    ],
+    "support": 1.3353742756809737,
+    "stability": 0.27427350937184003,
+    "coverage": 0.5,
+    "full_bpm": 49.93322195606447,
+    "two_band_bpm": 49.93322195606447,
+    "level_bpm": 74.6426393229446,
+    "f_full": 0.4891461649782924,
+    "f_two": 0.4877344877344877,
+    "f_full_150": 0.49782923299565845,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G066": {
+    "ref_bpm": 109.09090909091248,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3564961959771067,
+    "stability": 1.3472921818507017e-11,
+    "coverage": 1.0,
+    "full_bpm": 110.04334545117949,
+    "two_band_bpm": 110.04334545117949,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.9716312056737589,
+    "f_two": 0.7981220657276995,
+    "f_full_150": 0.9810874704491727,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G067": {
+    "ref_bpm": 109.09090909091248,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.829060607282061,
+    "stability": 1.3472921818507017e-11,
+    "coverage": 0.6896551724137931,
+    "full_bpm": 110.04334545117949,
+    "two_band_bpm": 110.04334545117949,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.8844339622641509,
+    "f_two": 0.7165898617511521,
+    "f_full_150": 0.9221698113207547,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G068": {
+    "ref_bpm": 146.34146341463284,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0894364011869906,
+    "stability": 1.021042029949376e-11,
+    "coverage": 0.7872340425531915,
+    "full_bpm": 145.20306485074573,
+    "two_band_bpm": 145.20306485074573,
+    "level_bpm": 72.60153242537287,
+    "f_full": 0.7366120218579235,
+    "f_two": 0.7294633077765609,
+    "f_full_150": 0.8896174863387979,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_G069": {
+    "ref_bpm": 96.77419354838722,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.8940192925920664,
+    "stability": 1.5263256016018333e-11,
+    "coverage": 1.0,
+    "full_bpm": 97.13559075160376,
+    "two_band_bpm": 97.13559075160376,
+    "level_bpm": 97.13559075160376,
+    "f_full": 0.946078431372549,
+    "f_two": 0.9607843137254901,
+    "f_full_150": 0.9877450980392156,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G070": {
+    "ref_bpm": 113.20754716981108,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1883067775589928,
+    "stability": 0.02041139233106994,
+    "coverage": 0.9038461538461539,
+    "full_bpm": 113.13708498984761,
+    "two_band_bpm": 113.13708498984761,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.0,
+    "f_two": 0.9811794228356338,
+    "f_full_150": 0.007547169811320754,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G071": {
+    "ref_bpm": 142.85714285714226,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0005002869879105,
+    "stability": 0.02069632472605333,
+    "coverage": 0.7307692307692307,
+    "full_bpm": 143.2040113484756,
+    "two_band_bpm": 143.2040113484756,
+    "level_bpm": 141.23247940650478,
+    "f_full": 0.20372184133202742,
+    "f_two": 0.9338598223099703,
+    "f_full_150": 0.2820763956904995,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G072": {
+    "ref_bpm": 120.0,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.3136324124610486,
+    "stability": 1.2397616275233582e-11,
+    "coverage": 0.9848484848484849,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.0,
+    "f_two": 0.9942965779467682,
+    "f_full_150": 0.0,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G073": {
+    "ref_bpm": 65.93406593406618,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1262211037712024,
+    "stability": 2.2502148499939176e-11,
+    "coverage": 0.8064516129032258,
+    "full_bpm": 65.88728138140584,
+    "two_band_bpm": 65.88728138140584,
+    "level_bpm": 65.88728138140584,
+    "f_full": 0.9481216457960644,
+    "f_two": 0.9373881932021467,
+    "f_full_150": 0.9660107334525939,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G074": {
+    "ref_bpm": 111.11111111110982,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1954499924297872,
+    "stability": 1.3472921818507017e-11,
+    "coverage": 0.9393939393939394,
+    "full_bpm": 110.04334545117949,
+    "two_band_bpm": 110.04334545117949,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.7102803738317758,
+    "f_two": 0.9017580144777664,
+    "f_full_150": 0.7435098650051921,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G075": {
+    "ref_bpm": 111.11111111110982,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1930100276286892,
+    "stability": 1.3472921818507017e-11,
+    "coverage": 0.975609756097561,
+    "full_bpm": 110.04334545117949,
+    "two_band_bpm": 110.04334545117949,
+    "level_bpm": 110.04334545117949,
+    "f_full": 0.9756888168557536,
+    "f_two": 0.9500805152979066,
+    "f_full_150": 0.9854132901134522,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G076": {
+    "ref_bpm": 127.65957446808541,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.04)"
+    ],
+    "support": 0.7114586079956295,
+    "stability": 0.040541774977796194,
+    "coverage": 0.7659574468085106,
+    "full_bpm": 126.40660989814036,
+    "two_band_bpm": 126.40660989814036,
+    "level_bpm": 126.40660989814036,
+    "f_full": 0.4362745098039216,
+    "f_two": 0.48588957055214727,
+    "f_full_150": 0.5171568627450981,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G077": {
+    "ref_bpm": 92.30769230769238,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5287784959951889,
+    "stability": 0.020411392330372806,
+    "coverage": 0.9661016949152542,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.05947955390334573,
+    "f_two": 0.08133086876155268,
+    "f_full_150": 0.14126394052044608,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G078": {
+    "ref_bpm": 85.7142857142871,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.4570147232931843,
+    "stability": 8.645625525856657e-12,
+    "coverage": 0.9076923076923077,
+    "full_bpm": 171.4837540058069,
+    "two_band_bpm": 171.4837540058069,
+    "level_bpm": 85.74187700290345,
+    "f_full": 0.6577301161751563,
+    "f_two": 0.6416443252904379,
+    "f_full_150": 0.6666666666666666,
+    "oct_full": false,
+    "oct_level": true
+   },
+   "RWC_G079": {
+    "ref_bpm": 84.50704225352123,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.21)"
+    ],
+    "support": 0.20158010152910713,
+    "stability": 0.2096908839484824,
+    "coverage": 0.2602739726027397,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.16736401673640167,
+    "f_two": 0.14783821478382148,
+    "f_full_150": 0.25662482566248257,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G080": {
+    "ref_bpm": 103.44827586206674,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)"
+    ],
+    "support": 0.6319653150369828,
+    "stability": 0.06039501670202409,
+    "coverage": 0.6164383561643836,
+    "full_bpm": 104.10734843535468,
+    "two_band_bpm": 104.10734843535468,
+    "level_bpm": 104.10734843535468,
+    "f_full": 0.9136047666335649,
+    "f_two": 0.9404761904761905,
+    "f_full_150": 0.9414101290963257,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G081": {
+    "ref_bpm": 125.00000000000267,
+    "status": "conditional",
+    "reasons": [
+     "tempo drift (stability 0.06)",
+     "inconsistent tempo (coverage 0.54)"
+    ],
+    "support": 0.8067984186735797,
+    "stability": 0.06295973701064878,
+    "coverage": 0.5405405405405406,
+    "full_bpm": 126.40660989814036,
+    "two_band_bpm": 126.40660989814036,
+    "level_bpm": 126.40660989814036,
+    "f_full": 0.23145884270578648,
+    "f_two": 0.2323314378554021,
+    "f_full_150": 0.34555827220863894,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G082": {
+    "ref_bpm": 92.3076923076915,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 0.5011198946730082,
+    "stability": 0.020696324724126466,
+    "coverage": 0.6956521739130435,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.2530487804878049,
+    "f_two": 0.24732824427480918,
+    "f_full_150": 0.47865853658536583,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G083": {
+    "ref_bpm": 83.33333333333347,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.20)"
+    ],
+    "support": 0.41795665656813175,
+    "stability": 0.1970136483247049,
+    "coverage": 0.38961038961038963,
+    "full_bpm": 113.13708498984761,
+    "two_band_bpm": 113.13708498984761,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.26587301587301587,
+    "f_two": 0.2742409402546523,
+    "f_full_150": 0.42063492063492064,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G084": {
+    "ref_bpm": 95.23809523809378,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.13)"
+    ],
+    "support": 0.4114267613643791,
+    "stability": 0.13285260375284458,
+    "coverage": 0.35185185185185186,
+    "full_bpm": 121.25732532083185,
+    "two_band_bpm": 121.25732532083185,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.2903629536921151,
+    "f_two": 0.2746566791510612,
+    "f_full_150": 0.48060075093867327,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G085": {
+    "ref_bpm": 75.47169811320738,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.10)"
+    ],
+    "support": 0.255643676926061,
+    "stability": 0.09928528675925823,
+    "coverage": 0.4482758620689655,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.1517241379310345,
+    "f_two": 0.12859560067681897,
+    "f_full_150": 0.2310344827586207,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G086": {
+    "ref_bpm": 74.53416149068326,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.13)"
+    ],
+    "support": 0.23551420455401617,
+    "stability": 0.12859310716689257,
+    "coverage": 0.3157894736842105,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.2630057803468208,
+    "f_two": 0.2905982905982906,
+    "f_full_150": 0.43930635838150295,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G087": {
+    "ref_bpm": 157.89473684210716,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.42)"
+    ],
+    "support": 0.46144000548349584,
+    "stability": 0.4196089746548799,
+    "coverage": 0.24528301886792453,
+    "full_bpm": 164.49821226497065,
+    "two_band_bpm": 164.49821226497065,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.6994535519125683,
+    "f_two": 0.7408759124087592,
+    "f_full_150": 0.8561020036429873,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G088": {
+    "ref_bpm": 101.6949152542367,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.13)"
+    ],
+    "support": 0.37070661360221263,
+    "stability": 0.12859310716689257,
+    "coverage": 0.24,
+    "full_bpm": 113.13708498984761,
+    "two_band_bpm": 113.13708498984761,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.4829629629629629,
+    "f_two": 0.6218236173393124,
+    "f_full_150": 0.6281481481481482,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G089": {
+    "ref_bpm": 68.18181818181853,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.24)"
+    ],
+    "support": 0.4508418273959892,
+    "stability": 0.2442340152831839,
+    "coverage": 0.17857142857142858,
+    "full_bpm": 151.36922347609533,
+    "two_band_bpm": 151.36922347609533,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.3232588699080158,
+    "f_two": 0.33025099075297226,
+    "f_full_150": 0.41524310118265445,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G090": {
+    "ref_bpm": 77.92207792207688,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.23)"
+    ],
+    "support": 0.32168919485329894,
+    "stability": 0.23409081459482348,
+    "coverage": 0.17647058823529413,
+    "full_bpm": 102.67407180503234,
+    "two_band_bpm": 102.67407180503234,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.3428571428571429,
+    "f_two": 0.3643724696356275,
+    "f_full_150": 0.46530612244897956,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G091": {
+    "ref_bpm": 68.18181818181799,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1504107364849376,
+    "stability": 1.0943257518333875e-11,
+    "coverage": 0.8939393939393939,
+    "full_bpm": 135.47924997800433,
+    "two_band_bpm": 135.47924997800433,
+    "level_bpm": 135.47924997800433,
+    "f_full": 0.6331096196868009,
+    "f_two": 0.6266666666666667,
+    "f_full_150": 0.6487695749440716,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G092": {
+    "ref_bpm": 75.94936708860767,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.45)"
+    ],
+    "support": 0.945795203706341,
+    "stability": 0.45026409135900486,
+    "coverage": 0.46774193548387094,
+    "full_bpm": 75.68461173804766,
+    "two_band_bpm": 75.68461173804766,
+    "level_bpm": 151.36922347609533,
+    "f_full": 0.9458598726114651,
+    "f_two": 0.9125596184419714,
+    "f_full_150": 0.9681528662420382,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_G093": {
+    "ref_bpm": 75.00000000000001,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0876585307119944,
+    "stability": 1.9862713903908935e-11,
+    "coverage": 0.6721311475409836,
+    "full_bpm": 74.64263932294459,
+    "two_band_bpm": 74.64263932294459,
+    "level_bpm": 113.13708498984761,
+    "f_full": 0.9478827361563518,
+    "f_two": 0.9168026101141925,
+    "f_full_150": 0.9674267100977199,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_G094": {
+    "ref_bpm": 64.51612903225808,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.0127396358647305,
+    "stability": 0.02041139234064788,
+    "coverage": 1.0,
+    "full_bpm": 64.98019170849885,
+    "two_band_bpm": 64.98019170849885,
+    "level_bpm": 129.96038341699767,
+    "f_full": 0.02015113350125945,
+    "f_two": 0.02015113350125945,
+    "f_full_150": 0.02015113350125945,
+    "oct_full": true,
+    "oct_level": false
+   },
+   "RWC_G095": {
+    "ref_bpm": 55.81395348837194,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.11)"
+    ],
+    "support": 0.3225689577061286,
+    "stability": 0.10641133554245662,
+    "coverage": 0.40816326530612246,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.18545454545454546,
+    "f_two": 0.13818181818181818,
+    "f_full_150": 0.3527272727272727,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G096": {
+    "ref_bpm": 93.74999999999991,
+    "status": "eligible",
+    "reasons": [
+     "strong, steady pulse"
+    ],
+    "support": 1.1324550004421292,
+    "stability": 0.020411392333838256,
+    "coverage": 0.8387096774193549,
+    "full_bpm": 93.17868691747647,
+    "two_band_bpm": 93.17868691747647,
+    "level_bpm": 93.17868691747647,
+    "f_full": 0.9923664122137404,
+    "f_two": 0.9897959183673469,
+    "f_full_150": 0.9923664122137404,
+    "oct_full": true,
+    "oct_level": true
+   },
+   "RWC_G097": {
+    "ref_bpm": 34.285714285714285,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.15)"
+    ],
+    "support": 0.17192925260957195,
+    "stability": 0.15108452478461773,
+    "coverage": 0.3076923076923077,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.2177293934681182,
+    "f_two": 0.1609907120743034,
+    "f_full_150": 0.30482115085536554,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G098": {
+    "ref_bpm": 38.834951456310634,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.22)"
+    ],
+    "support": 0.15662711740216329,
+    "stability": 0.22046018110416407,
+    "coverage": 0.19047619047619047,
+    "full_bpm": 117.9415373832881,
+    "two_band_bpm": 117.9415373832881,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.24406779661016947,
+    "f_two": 0.17741935483870971,
+    "f_full_150": 0.3480225988700565,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G099": {
+    "ref_bpm": 69.767441860464,
+    "status": "excluded",
+    "reasons": [
+     "no periodic structure (support 0.15)"
+    ],
+    "support": 0.14551231356719757,
+    "stability": 0.29278192745297055,
+    "coverage": 0.09836065573770492,
+    "full_bpm": 119.58793989079508,
+    "two_band_bpm": 119.58793989079508,
+    "level_bpm": 119.58793989079508,
+    "f_full": 0.3319727891156463,
+    "f_two": 0.28415300546448086,
+    "f_full_150": 0.47074829931972795,
+    "oct_full": false,
+    "oct_level": false
+   },
+   "RWC_G100": {
+    "ref_bpm": 66.66666666666625,
+    "status": "excluded",
+    "reasons": [
+     "tempo changes continuously (stability 0.15)"
+    ],
+    "support": 0.2882049697545983,
+    "stability": 0.1510845247853754,
+    "coverage": 0.3404255319148936,
+    "full_bpm": 131.77456276281168,
+    "two_band_bpm": 131.77456276281168,
+    "level_bpm": 122.95001450304099,
+    "f_full": 0.4720893141945774,
+    "f_two": 0.46645367412140576,
+    "f_full_150": 0.5709728867623605,
+    "oct_full": false,
+    "oct_level": false
+   }
+  }
+ }
+}

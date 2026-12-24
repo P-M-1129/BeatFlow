@@ -115,6 +115,7 @@ python experiments/07_candombe.py [audio_dir] [ann_dir]  # real music (Candombe)
 python experiments/08_two_band.py [audio_dir] [ann_dir]   # two-band level/phase strategy
 python experiments/09_edm_sample.py [n] [wav_tar] [json_dir]  # EDM sampled eval
 python experiments/10_real_end_to_end.py [audio_dir] [ann_dir]  # Candombe -> fixed BPM
+python experiments/11_rwc.py [wav_root] [ann_root] [max/genre]  # RWC 5 genres
 ```
 
 Results land in `experiments/results/*.json`, rendered audio in
@@ -218,6 +219,33 @@ The low tail of the grid F is a phase ambiguity in the *re-tracker* (a few
 rendered tracks are re-tracked half a beat off the grid), not a rendering
 offset: measuring the rendered beat positions against the target grid gives a
 median offset of −4 ms.
+
+### RWC Music Database (cross-genre, 328 tracks)
+
+`11_rwc.py` validates the eligibility tiers on five genres (Popular,
+Classical, Jazz, Rock, World):
+
+| genre | n | F (full band) | F (two-band) | eligible / cond. / excluded |
+| --- | --- | --- | --- | --- |
+| Popular | 100 | 0.822 | 0.780 | 86 / 7 / 7 |
+| Rock | 15 | 0.809 | **0.906** | 15 / 0 / 0 |
+| World | 102 | 0.622 | 0.654 | 61 / 15 / 26 |
+| Jazz | 50 | 0.606 | 0.605 | 21 / 18 / 11 |
+| Classical | 61 | 0.557 | 0.573 | 14 / 18 / 29 |
+
+The eligibility classifier is strongly predictive of actual beat-tracking
+quality, confirming the scope boundary:
+
+| status | n | mean F | median F | F>0.8 | octave acc |
+| --- | --- | --- | --- | --- | --- |
+| eligible | 197 | 0.765 | 0.884 | 58 % | 0.74 |
+| conditional | 58 | 0.632 | 0.578 | 28 % | 0.53 |
+| excluded | 73 | 0.475 | 0.459 | 11 % | 0.25 |
+
+The two-band strategy helps most on drum-driven music (Rock 0.809 → 0.906,
+Candombe 0.571 → 0.813, EDM 0.526 → 0.699) and is roughly neutral elsewhere.
+The remaining octave accuracy gap on Classical (0.23) shows that the
+tapping-range prior does not transfer to rubato repertoire.
 
 ### EDM drum set
 
