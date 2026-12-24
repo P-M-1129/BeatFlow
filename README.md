@@ -113,6 +113,8 @@ python experiments/05_rhythm_levels.py # level enumeration, recommendation, over
 python experiments/06_eligibility_stereo.py  # eligibility classification + stereo
 python experiments/07_candombe.py [audio_dir] [ann_dir]  # real music (Candombe)
 python experiments/08_two_band.py [audio_dir] [ann_dir]   # two-band level/phase strategy
+python experiments/09_edm_sample.py [n] [wav_tar] [json_dir]  # EDM sampled eval
+python experiments/10_real_end_to_end.py [audio_dir] [ann_dir]  # Candombe -> fixed BPM
 ```
 
 Results land in `experiments/results/*.json`, rendered audio in
@@ -198,6 +200,24 @@ the big piano drum, while chico/repique play denser, brighter patterns that
 dominate a full-band onset envelope. The residual error is mostly a half-beat
 phase slip between neighbouring drums rather than random jitter: at ±150 ms the
 baseline already scores 0.95.
+
+### Real music end-to-end (Candombe → 100 / 120 BPM)
+
+`10_real_end_to_end.py` runs the full pipeline on all 35 Candombe tracks and
+checks the SPEC criteria on the *rendered* audio:
+
+| criterion | result | SPEC target |
+| --- | --- | --- |
+| mapping valid | all tracks | yes |
+| duration error | max 1.47 % | ≤ 2 % |
+| newly clipped samples | 0 | 0 |
+| spectral similarity | 0.998–1.000 | — |
+| re-tracked grid F | median 0.87, 21–22/35 above 0.8 | — |
+
+The low tail of the grid F is a phase ambiguity in the *re-tracker* (a few
+rendered tracks are re-tracked half a beat off the grid), not a rendering
+offset: measuring the rendered beat positions against the target grid gives a
+median offset of −4 ms.
 
 ### EDM drum set
 
